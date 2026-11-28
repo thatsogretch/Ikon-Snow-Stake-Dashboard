@@ -18,7 +18,7 @@
     "copper": {
       "status": "Open",
       "detail": "Open (5%)",
-      "lifts_open": 5,
+      "lifts_open": 6,
       "lifts_total": 23,
       "runs_open": 9,
       "runs_total": 162,
@@ -48,7 +48,7 @@
     "eldora": {
       "status": "Open",
       "detail": "Open (6%)",
-      "lifts_open": 1,
+      "lifts_open": 2,
       "lifts_total": 10,
       "runs_open": 4,
       "runs_total": 63,
@@ -87,7 +87,7 @@
       "percent_open": 0.05,
       "surface": null,
       "notes": "The snow started to fall around 4:30 a.m. this morning and it should stick around for most of the day. Plan for breezy conditions and cooler temperatures today. Bundle up and go have some fun! Celebrate the start of the season at the Sundeck today! Raise a glass to the 2026-2027 season at the first après party of the winter with handcrafted Aspen Vodka cocktails. Enjoy outstanding food and drink specials to the tunes by DJ Ryan Golbus! Don’t miss your chance to donate to the Caring for Community Fund to receive a coveted Community Sticker. All the fun starts at 12:30 p.m.! Safety tip of the da",
-      "reported_at": "2026-11-28T15:07:00Z",
+      "reported_at": "2026-11-28T16:06:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-11-28T12:58:00Z",
+      "reported_at": "2026-11-28T16:03:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-11-28T13:02:00Z",
+      "reported_at": "2026-11-28T16:03:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -132,10 +132,10 @@
       "percent_open": 0.01,
       "surface": null,
       "notes": "The AspenSnowmass app will give you access to everything you need to enjoy your on-mountain experience.",
-      "reported_at": "2026-11-28T13:02:00Z",
+      "reported_at": "2026-11-28T16:03:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-11-28T15:52:25Z",
+  "updated": "2026-11-28T16:54:19Z",
   "source": "OpenSnow resort reports"
 }
