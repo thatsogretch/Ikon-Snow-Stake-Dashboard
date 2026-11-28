@@ -73,7 +73,7 @@
       "surface": "Powder",
       "notes": "November 28, 2026- Good Morning Skiers and Riders! This is Laurie with your snow report from 5am for Saturday, November 28th. Remember, the easiest way to get up to date information is on the Ikon Pass app or website. It’s a powder day in the Boat! At Mid Mountain, we’ve had 5 new inches of snow in the past 24 hours, with 5 inches falling since the mountain closed yesterday. At the Summit, we’ve had 7 new inches of snow in the past 24 hours, with 7 inches falling since the mountain closed yesterday. Our Mid mountain base is 7 inches, the temperature is 31 degrees, the winds are 10 miles per ho",
       "reported_at": "2026-11-28T12:04:09Z",
-      "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report"
+      "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
       "status": "Open",
@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.05,
       "surface": null,
-      "notes": "We are grateful for skiing, snowboarding and you! Thanks to everyone who came out Thursday to celebrate the 80th time Aspen Mountain opened for the season! Winter is officially underway. Start the season with fresh turns, open runs, and the stoke of getting back on the mountain. Keep the celebrations going this Saturday with opening parties at the Sundeck and Elk Camp. With snow in the forecast, the season is off to a promising start. Here's to 80 years of mountain memories and many more to come. Safety tip of the day: Always stay in control. You must be able to stop or avoid people or objects",
-      "reported_at": "2026-11-28T12:45:00Z",
+      "notes": "The snow started to fall around 4:30 a.m. this morning and it should stick around for most of the day. Plan for breezy conditions and cooler temperatures today. Bundle up and go have some fun! Celebrate the start of the season at the Sundeck today! Raise a glass to the 2026-2027 season at the first après party of the winter with handcrafted Aspen Vodka cocktails. Enjoy outstanding food and drink specials to the tunes by DJ Ryan Golbus! Don’t miss your chance to donate to the Caring for Community Fund to receive a coveted Community Sticker. All the fun starts at 12:30 p.m.! Safety tip of the da",
+      "reported_at": "2026-11-28T15:07:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-11-28T14:54:21Z",
+  "updated": "2026-11-28T15:52:25Z",
   "source": "OpenSnow resort reports"
 }
