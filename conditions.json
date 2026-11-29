@@ -96,7 +96,7 @@
       "lifts_open": null,
       "lifts_total": 5,
       "runs_open": null,
-      "runs_total": 122,
+      "runs_total": 117,
       "acres_open": null,
       "acres_total": null,
       "percent_open": null,
@@ -109,7 +109,7 @@
       "status": "Closed",
       "detail": "Opening Dec 12",
       "lifts_open": null,
-      "lifts_total": 8,
+      "lifts_total": 5,
       "runs_open": null,
       "runs_total": 44,
       "acres_open": null,
@@ -122,20 +122,20 @@
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open (1%)",
+      "detail": "Open",
       "lifts_open": 4,
       "lifts_total": 20,
       "runs_open": 1,
       "runs_total": 98,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": 0.01,
+      "acres_open": 16,
+      "acres_total": 3342,
+      "percent_open": 0,
       "surface": null,
       "notes": "The AspenSnowmass app will give you access to everything you need to enjoy your on-mountain experience.",
       "reported_at": "2026-11-29T12:54:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-11-29T15:50:26Z",
+  "updated": "2026-11-29T16:53:30Z",
   "source": "OpenSnow resort reports"
 }
