@@ -77,14 +77,14 @@
     },
     "aspenmtn": {
       "status": "Open",
-      "detail": "Open (12%)",
+      "detail": "Open (13%)",
       "lifts_open": 2,
       "lifts_total": 6,
-      "runs_open": 5,
+      "runs_open": 6,
       "runs_total": 104,
-      "acres_open": 97,
+      "acres_open": 104,
       "acres_total": 828,
-      "percent_open": 0.12,
+      "percent_open": 0.13,
       "surface": null,
       "notes": "The snow started to fall around 4:30 a.m. this morning and it should stick around for most of the day. Plan for breezy conditions and cooler temperatures today. Bundle up and go have some fun! Celebrate the start of the season at the Sundeck today! Raise a glass to the 2026-2027 season at the first après party of the winter with handcrafted Aspen Vodka cocktails. Enjoy outstanding food and drink specials to the tunes by DJ Ryan Golbus! Don’t miss your chance to donate to the Caring for Community Fund to receive a coveted Community Sticker. All the fun starts at 12:30 p.m.! Safety tip of the da",
       "reported_at": "2026-11-29T12:52:00Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-11-29T16:53:30Z",
+  "updated": "2026-11-29T19:58:46Z",
   "source": "OpenSnow resort reports"
 }
