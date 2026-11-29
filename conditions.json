@@ -2,14 +2,14 @@
   "resorts": {
     "abasin": {
       "status": "Open",
-      "detail": "Open",
-      "lifts_open": null,
-      "lifts_total": null,
-      "runs_open": null,
-      "runs_total": null,
+      "detail": "Open (3%)",
+      "lifts_open": 4,
+      "lifts_total": 9,
+      "runs_open": 4,
+      "runs_total": 145,
       "acres_open": null,
       "acres_total": null,
-      "percent_open": null,
+      "percent_open": 0.03,
       "surface": "Packed Powder",
       "notes": "We are open for the 2026/27 Season!As A-Basin celebrates its 80th anniversary this winter, the ski area will mark the occasionwith a season-long celebration of the people and culture that have shaped The Legend forgenerations. While much has changed over eight decades, the spirit of A-Basin remains thesame.All season long, join us in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday",
       "reported_at": "2026-11-29T12:45:05Z",
@@ -122,20 +122,20 @@
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open",
+      "detail": "Open (1%)",
       "lifts_open": 4,
       "lifts_total": 20,
       "runs_open": 1,
       "runs_total": 98,
-      "acres_open": 16,
-      "acres_total": 3342,
-      "percent_open": 0,
+      "acres_open": null,
+      "acres_total": null,
+      "percent_open": 0.01,
       "surface": null,
       "notes": "The AspenSnowmass app will give you access to everything you need to enjoy your on-mountain experience.",
       "reported_at": "2026-11-29T12:54:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-11-29T13:44:47Z",
+  "updated": "2026-11-29T15:50:26Z",
   "source": "OpenSnow resort reports"
 }
