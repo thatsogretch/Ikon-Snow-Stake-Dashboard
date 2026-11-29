@@ -17,17 +17,17 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (5%)",
+      "detail": "Open (6%)",
       "lifts_open": 6,
       "lifts_total": 23,
-      "runs_open": 9,
+      "runs_open": 10,
       "runs_total": 162,
-      "acres_open": 137,
+      "acres_open": 143,
       "acres_total": 2538,
-      "percent_open": 0.05,
+      "percent_open": 0.06,
       "surface": null,
-      "notes": "Hello and Good Morning! Copper's weather report is 2\" of new snow overnight and its still coming down with another 4-6\" possible, making everything look a little more like winter today. It'll be breezy, with a west northwest wind around 15-20mph and gusting near the 40's with temps around 33°.Copper is also hosting the World Cup race this weekend in East village. Event schedule can be found here!Enjoy the new snow and we'll see you out there.",
-      "reported_at": "2026-11-28T12:00:00Z",
+      "notes": "Yesterday was just the beginning, Copper Mountain! We received 9 inches of new snow in the last 48 hours, and there's more in the forecast this week!While you're out enjoying those soft turns today, make sure to bundle up. Temperatures will start in the single digits this morning, gradually climbing into the 20s by mid-afternoon. Expect light westerly winds with gusts reaching into the mid-teens. The great news? The sun will be shining, giving us at least the illusion of warmth!With today's favorable weather conditions, the Stifel Copper Cup Men's Giant Slalom is expected to kick off at 10 a.m",
+      "reported_at": "2026-11-29T12:05:24Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
     "winterpark": {
@@ -40,9 +40,9 @@
       "acres_open": 77,
       "acres_total": 3081,
       "percent_open": 0.02,
-      "surface": "Machine Made",
+      "surface": "Machine Groomed Packed Powder",
       "notes": null,
-      "reported_at": "2026-11-28T16:45:12Z",
+      "reported_at": "2026-11-29T12:11:32Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-11-28T17:50:10Z",
+  "updated": "2026-11-29T12:30:05Z",
   "source": "OpenSnow resort reports"
 }
