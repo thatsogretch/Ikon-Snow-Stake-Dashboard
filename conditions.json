@@ -47,14 +47,14 @@
     },
     "eldora": {
       "status": "Open",
-      "detail": "Open (6%)",
+      "detail": "Open (8%)",
       "lifts_open": 2,
       "lifts_total": 10,
-      "runs_open": 4,
+      "runs_open": 5,
       "runs_total": 63,
       "acres_open": null,
       "acres_total": null,
-      "percent_open": 0.06,
+      "percent_open": 0.08,
       "surface": null,
       "notes": "5:30 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Tuesday, December 1, 2026.Happy Tuesday, and happy December everyone!! We're officially one week into the new season, and we couldn't be more excited about what we've accomplished, as well as what's ahead! We’re keeping that good energy going into today with partly cloudy skies, highs in the mid 40's, and a slight breeze out of the southwest. Come on up today for a great day on the hill!Alpenglow chair will spin at 9:00 AM today, serving 1,000 vertical feet of terrain across two top-to-bottom runs, includin",
       "reported_at": "2026-12-01T12:13:53Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-01T16:33:06Z",
+  "updated": "2026-12-01T18:35:10Z",
   "source": "OpenSnow resort reports"
 }
