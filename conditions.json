@@ -87,7 +87,7 @@
       "percent_open": 0.13,
       "surface": null,
       "notes": "It will be partly cloudy today with mountain high temperatures in the low 30’s. Skip the stress and give your favorite skier or snowboarder something they'll actually appreciate. From Aspen Collection layers and accessories to gear, tunes, and experiences from Four Mountain Sports, our holiday gift guide is packed with ideas for skiers, riders, and anyone who loves winter. And this season, select Aspen Collection kits come with a lift ticket, making it even easier to give the gift of a ski day. Find something they'll love or make your own wish list while you're at it. Safety tip of the day: Re",
-      "reported_at": "2026-12-01T13:22:00Z",
+      "reported_at": "2026-12-01T16:02:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-01T13:02:00Z",
+      "reported_at": "2026-12-01T16:02:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-01T13:02:00Z",
+      "reported_at": "2026-12-01T16:02:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.01,
       "surface": null,
-      "notes": "Complimentary s'mores are served daily, 3:30pm, at the Base Village and mall fire pits. Safety tip of the day: You must prevent runaway equiptment. Know and Obey the Code. It's Your Responsibility.",
-      "reported_at": "2026-12-01T13:02:00Z",
+      "notes": "A mix of clouds and sun. A few flurries or snow showers possible. High near 45F. Winds S at 5 to 10 mph. Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: Read and obey all signs, warnings and hazard markings. It's Your Responsibility.",
+      "reported_at": "2026-12-01T16:02:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-01T14:10:41Z",
+  "updated": "2026-12-01T16:33:06Z",
   "source": "OpenSnow resort reports"
 }
