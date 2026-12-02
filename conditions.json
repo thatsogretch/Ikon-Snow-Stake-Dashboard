@@ -37,12 +37,12 @@
       "lifts_total": 24,
       "runs_open": 12,
       "runs_total": 171,
-      "acres_open": 81,
+      "acres_open": 82,
       "acres_total": 3081,
       "percent_open": 0.03,
       "surface": "Machine Groomed Packed Powder",
       "notes": null,
-      "reported_at": "2026-12-02T11:57:16Z",
+      "reported_at": "2026-12-02T16:45:40Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-02T15:52:09Z",
+  "updated": "2026-12-02T17:57:24Z",
   "source": "OpenSnow resort reports"
 }
