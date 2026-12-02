@@ -65,7 +65,7 @@
       "detail": "Open (1%)",
       "lifts_open": 6,
       "lifts_total": 23,
-      "runs_open": 4,
+      "runs_open": 5,
       "runs_total": 184,
       "acres_open": 51,
       "acres_total": 3741,
@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.13,
       "surface": null,
-      "notes": "It will be partly cloudy today with mountain high temperatures in the low 30’s. Skip the stress and give your favorite skier or snowboarder something they'll actually appreciate. From Aspen Collection layers and accessories to gear, tunes, and experiences from Four Mountain Sports, our holiday gift guide is packed with ideas for skiers, riders, and anyone who loves winter. And this season, select Aspen Collection kits come with a lift ticket, making it even easier to give the gift of a ski day. Find something they'll love or make your own wish list while you're at it. Safety tip of the day: Re",
-      "reported_at": "2026-12-02T12:46:00Z",
+      "notes": "Grab the low light goggles today as clouds will roll in ahead of light snow tonight. Temperatures will be around 30 degrees on mountain. Tonight, 1-3” of snow is forecast to fall on mountain. Safety tip of the day: Keep off closed trails and out of closed areas. Know and Obey the Code. It's Your Responsibility.",
+      "reported_at": "2026-12-02T13:44:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-02T12:44:00Z",
+      "reported_at": "2026-12-02T12:59:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -122,20 +122,20 @@
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open (1%)",
-      "lifts_open": 4,
+      "detail": "Open (3%)",
+      "lifts_open": 5,
       "lifts_total": 20,
-      "runs_open": 1,
+      "runs_open": 5,
       "runs_total": 98,
-      "acres_open": 16,
+      "acres_open": 84,
       "acres_total": 3342,
-      "percent_open": 0.01,
+      "percent_open": 0.03,
       "surface": null,
-      "notes": "Weather- Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: Read and obey all signs, warnings and hazard markings. It's Your Responsibility.",
-      "reported_at": "2026-12-02T12:55:00Z",
+      "notes": "VILLAGE EXPRESS TO MIDWAY STATION OPEN. NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Snow showers in the morning will give way to a mixture of rain and snow for the afternoon. High near 40F. Winds N at 5 to 10 mph. Chance of precip 80%. Snow accumulations less than one inch. Four-Mountain Sports have all the latest ski and snowboard brands available for rental or purchase, with numerous convenient locations. Safety tip of the day: Keep off closed trails and out of closed areas. It's Your Responsibility.",
+      "reported_at": "2026-12-02T14:15:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-02T13:14:17Z",
+  "updated": "2026-12-02T15:52:09Z",
   "source": "OpenSnow resort reports"
 }
