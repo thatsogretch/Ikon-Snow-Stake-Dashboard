@@ -12,7 +12,7 @@
       "percent_open": 0.03,
       "surface": "Machine Groomed",
       "notes": "We are open for the 2026/27 Season!As A-Basin celebrates its 80th anniversary this winter, the ski area will mark the occasionwith a season-long celebration of the people and culture that have shaped The Legend forgenerations. While much has changed over eight decades, the spirit of A-Basin remains thesame.All season long, join us in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday",
-      "reported_at": "2026-12-02T12:04:14Z",
+      "reported_at": "2026-12-03T12:36:12Z",
       "terrain_url": "https://www.arapahoebasin.com/snow-report/#terrainAndLiftStatus"
     },
     "copper": {
@@ -26,8 +26,8 @@
       "acres_total": 2538,
       "percent_open": 0.06,
       "surface": null,
-      "notes": "Rise and shine, here's your Copper Snow Report for Wednesday, December 2nd.No no snow to talk about just yet, but that should change later today. Today we'll see increasing clouds as our next storm approaches. Temps will be in the mid to high 30s at mid-mountain with light winds out of the south. Snow picks up closer to sunset and continues off and on throughout the day on Thursday. 4\"-8\" inches is expected at this time.Skid Road reopens today, providing access to the Super Bee lift and East Village. Speaking of East Villlage, JJ's Rocky Mountain Tavern will also open for the season today. Mor",
-      "reported_at": "2026-12-02T12:00:00Z",
+      "notes": "Happy Thursday!If you crossed your toes, froze your spoons, and did your best snow dance... thank you! It worked. We have 4\" of new snow this morning. The storm should deliver a few more inches through the morning but will break as the day goes on. Today, you can expect mostly cloudy skies and temperatures hovering around 25 degrees with light winds out of the northwest.Carefree is opening and more terrain announcements are ahead in the coming days so stay tuned to https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report/ for the latest as we head into the weekend.Rememb",
+      "reported_at": "2026-12-03T12:00:00Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
     "winterpark": {
@@ -42,7 +42,7 @@
       "percent_open": 0.03,
       "surface": "Machine Groomed Packed Powder",
       "notes": null,
-      "reported_at": "2026-12-02T16:45:40Z",
+      "reported_at": "2026-12-03T12:10:17Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -62,17 +62,17 @@
     },
     "steamboat": {
       "status": "Open",
-      "detail": "Open (1%)",
-      "lifts_open": 6,
+      "detail": "Open (2%)",
+      "lifts_open": 9,
       "lifts_total": 23,
-      "runs_open": 5,
+      "runs_open": 7,
       "runs_total": 184,
-      "acres_open": 51,
-      "acres_total": 3741,
-      "percent_open": 0.01,
-      "surface": "Packed Powder / Machine Made",
-      "notes": "December 2nd, 2026- Good Morning Skiers and Riders! This is Eli with your snow report from 5am for Wednesday, December 2nd. Remember the easiest way to get up to date information is on the Ikon Pass app or website. Our Mid mountain base is 9 inches, the temperature is 34 degrees, the winds are 1 miles per hour from the northeast, with cloudy skies. The Summit base is 16 inches, the temperature is 28 degrees, the winds 2 miles per hour from the west. The base temperature is 28 degrees. We will be skiing and riding on 7 lifts, 5 runs, and 51.2 acres on machine made snow. This Saturday, December ",
-      "reported_at": "2026-12-02T12:47:18Z",
+      "acres_open": null,
+      "acres_total": null,
+      "percent_open": 0.02,
+      "surface": "Packed Powder",
+      "notes": null,
+      "reported_at": "2026-12-03T12:37:27Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-02T17:57:24Z",
+  "updated": "2026-12-03T12:57:05Z",
   "source": "OpenSnow resort reports"
 }
