@@ -20,9 +20,9 @@
       "detail": "Open (6%)",
       "lifts_open": 6,
       "lifts_total": 23,
-      "runs_open": 10,
+      "runs_open": 11,
       "runs_total": 162,
-      "acres_open": 149,
+      "acres_open": 161,
       "acres_total": 2538,
       "percent_open": 0.06,
       "surface": null,
@@ -42,13 +42,13 @@
       "percent_open": 0.03,
       "surface": "Machine Groomed Packed Powder",
       "notes": null,
-      "reported_at": "2026-12-03T12:10:17Z",
+      "reported_at": "2026-12-03T13:09:03Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
       "status": "Open",
       "detail": "Open (8%)",
-      "lifts_open": 2,
+      "lifts_open": 4,
       "lifts_total": 10,
       "runs_open": 5,
       "runs_total": 63,
@@ -56,23 +56,23 @@
       "acres_total": null,
       "percent_open": 0.08,
       "surface": null,
-      "notes": "5:30 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Wednesday, December 2, 2026.Happy Wednesday! We're one week into the new season, and we couldn't be more stoked about what we've accomplished, as well as what's ahead! We’re keeping that good energy going into today with partly sunny skies, high temps around 40, and a slight breeze out of the southwest. Come on up today for a great day on the hill!Alpenglow chair will spin at 9:00 AM today, serving 1,000 vertical feet of terrain across four trails, including Hornblower, Windmill, Klondike, and International",
-      "reported_at": "2026-12-02T12:30:29Z",
+      "notes": "5:46 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Thursday, December 3, 2026.WAHOO! We picked up 3 inches of fresh snow overnight! Snow is forecasted to wrap up around 8 AM, with another 1 to 2 inches possible. Highs are expected to hit around 28, so bundle up.Beginners and families, this one's for you! Little Hawk lift and trail both open today, and Sunkid lift and trail are open to the public through Friday. More green terrain is on the way!Mark your calendars for Peaks & Pints this Saturday, December 5. Ski in the morning, then head upstairs at Indian P",
+      "reported_at": "2026-12-03T12:46:29Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
       "status": "Open",
       "detail": "Open (2%)",
-      "lifts_open": 9,
+      "lifts_open": 8,
       "lifts_total": 23,
       "runs_open": 7,
       "runs_total": 184,
-      "acres_open": null,
-      "acres_total": null,
+      "acres_open": 74,
+      "acres_total": 3741,
       "percent_open": 0.02,
-      "surface": "Packed Powder",
-      "notes": null,
-      "reported_at": "2026-12-03T12:37:27Z",
+      "surface": "Packed Powder / Machine Made",
+      "notes": "December 3rd, 2026- Good Morning Skiers and Riders! This is Eli with your snow report from 5am for Thursday, December 3rd. Remember the easiest way to get up to date information is on the Ikon Pass app or website. At Mid Mountain, we’ve had 1.5 new inches of snow in the past 24 hours, and we’ve received 1 new inches of snow in the past 24 hours at the Summit. All but a trace of that fell since the mountain closed yesterday. Our Mid mountain base is 10 inches, the temperature is 28 degrees, the winds are 6 miles per hour from the northeast, with cloudy skies. The Summit base is 15 inches, the t",
+      "reported_at": "2026-12-03T12:42:43Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.13,
       "surface": null,
-      "notes": "Grab the low light goggles today as clouds will roll in ahead of light snow tonight. Temperatures will be around 30 degrees on mountain. Tonight, 1-3” of snow is forecast to fall on mountain. Safety tip of the day: Keep off closed trails and out of closed areas. Know and Obey the Code. It's Your Responsibility.",
-      "reported_at": "2026-12-02T13:44:00Z",
+      "notes": "5-7” of new snow fell overnight and top to bottom on Aspen Mountain will be great today. The Village Express lift opened Wednesday and will offer access to the mountain from the midway station down. Saturday, the Nell Bell lift opens on Aspen Mountain and the new 26,000 square foot Ullrhof restaurant on Snowmass opens for the season! Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. Know and Obey the Code. It's Your Responsibility.",
+      "reported_at": "2026-12-03T13:57:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-02T12:59:00Z",
+      "reported_at": "2026-12-03T12:51:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-02T12:59:00Z",
+      "reported_at": "2026-12-03T12:50:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.03,
       "surface": null,
-      "notes": "VILLAGE EXPRESS TO MIDWAY STATION OPEN. NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Snow showers in the morning will give way to a mixture of rain and snow for the afternoon. High near 40F. Winds N at 5 to 10 mph. Chance of precip 80%. Snow accumulations less than one inch. Four-Mountain Sports have all the latest ski and snowboard brands available for rental or purchase, with numerous convenient locations. Safety tip of the day: Keep off closed trails and out of closed areas. It's Your Responsibility.",
-      "reported_at": "2026-12-02T14:15:00Z",
+      "notes": "VILLAGE EXPRESS TO MIDWAY STATION OPEN. NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cloudy with snow showers mainly during the morning. High 36F. Winds NW at 5 to 10 mph. Chance of snow 40%. Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. It's Your Responsibility.",
+      "reported_at": "2026-12-03T13:59:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-03T12:57:05Z",
+  "updated": "2026-12-03T15:35:12Z",
   "source": "OpenSnow resort reports"
 }
