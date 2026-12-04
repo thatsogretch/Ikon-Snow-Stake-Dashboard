@@ -122,20 +122,20 @@
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open",
-      "lifts_open": null,
-      "lifts_total": null,
-      "runs_open": null,
-      "runs_total": null,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": null,
+      "detail": "Open (3%)",
+      "lifts_open": 5,
+      "lifts_total": 20,
+      "runs_open": 5,
+      "runs_total": 98,
+      "acres_open": 84,
+      "acres_total": 3342,
+      "percent_open": 0.03,
       "surface": null,
       "notes": "VILLAGE EXPRESS TO MIDWAY STATION OPEN. NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cloudy with snow showers mainly during the morning. High 36F. Winds NW at 5 to 10 mph. Chance of snow 40%. Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. It's Your Responsibility.",
       "reported_at": "2026-12-04T12:59:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-04T13:53:53Z",
+  "updated": "2026-12-04T15:13:51Z",
   "source": "OpenSnow resort reports"
 }
