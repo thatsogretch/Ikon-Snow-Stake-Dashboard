@@ -77,14 +77,14 @@
     },
     "aspenmtn": {
       "status": "Open",
-      "detail": "Open (10%)",
+      "detail": "Open (17%)",
       "lifts_open": 2,
-      "lifts_total": 8,
-      "runs_open": 10,
+      "lifts_total": 6,
+      "runs_open": 14,
       "runs_total": 104,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": 0.1,
+      "acres_open": 142,
+      "acres_total": 828,
+      "percent_open": 0.17,
       "surface": null,
       "notes": "5-7” of new snow fell overnight and top to bottom on Aspen Mountain will be great today. The Village Express lift opened Wednesday and will offer access to the mountain from the midway station down. Saturday, the Nell Bell lift opens on Aspen Mountain and the new 26,000 square foot Ullrhof restaurant on Snowmass opens for the season! Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. Know and Obey the Code. It's Your Responsibility.",
       "reported_at": "2026-12-04T13:00:00Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-04T16:36:44Z",
+  "updated": "2026-12-04T23:34:25Z",
   "source": "OpenSnow resort reports"
 }
