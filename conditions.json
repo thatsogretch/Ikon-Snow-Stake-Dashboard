@@ -47,14 +47,14 @@
     },
     "eldora": {
       "status": "Open",
-      "detail": "Open (13%)",
-      "lifts_open": 5,
+      "detail": "Open (14%)",
+      "lifts_open": 6,
       "lifts_total": 10,
-      "runs_open": 8,
+      "runs_open": 9,
       "runs_total": 63,
       "acres_open": null,
       "acres_total": null,
-      "percent_open": 0.13,
+      "percent_open": 0.14,
       "surface": null,
       "notes": "5:29 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Saturday, December 5, 2026.Happy Saturday, skiers and riders! We've got fresh snow, fun festivities, and more terrain to explore, so let's get this weekend rolling!First up, Peaks & Pints Beer Fest is happening today from noon to 3:00 upstairs in Indian Peaks Lodge! Swing by for tasty pours from Colorado's vibrant craft-beer scene, live tunes from Muleshoe Trio, and a prize giveaway at 3:00. Admission is free, and the event is for ages 21 and up.Out on the mountain, conditions are looking mighty nice thanks",
       "reported_at": "2026-12-05T12:29:44Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-05T15:21:53Z",
+  "updated": "2026-12-05T17:27:35Z",
   "source": "OpenSnow resort reports"
 }
