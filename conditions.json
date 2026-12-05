@@ -26,7 +26,7 @@
       "acres_total": 2538,
       "percent_open": 0.07,
       "surface": null,
-      "notes": "Good morning and thanks for tuning into Copper Mountain's snow reportHappy to say we received 3 inches! Mostly coming down in the last hour with precipitation rounding off before 10am. Weather will look a bit chilly with wind as high as 25 mph and gust doubling that. The noon temp will be around 20 degrees with some sun chance during the middle of the day.Be on the lookout for Woodward Express opening up today. As we open more trails, remember to respect rope closures. Get some fresh turns and head down to Snowsation happening at center village at 1pm!",
+      "notes": "Good morning and thanks for tuning into Copper Mountain's Snow Report.Happy to say we received 3 inches! Mostly coming down in the last hour, with precipitation rounding off before 10am. Weather will look a bit chilly with wind as high as 15 mph and gust doubling that. The noon temp will be around 20 degrees with some sun chance during the middle of the day.Be on the lookout for Woodward Express opening up today. As we open more trails, remember to respect rope closures. Get some fresh turns and head down to Snowsation happening at center village at 1pm!",
       "reported_at": "2026-12-05T12:00:00Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
@@ -56,14 +56,14 @@
       "acres_total": null,
       "percent_open": 0.13,
       "surface": null,
-      "notes": "5:29 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Saturday, December 5, 2026.Happy Saturday! Today, the Peaks & Pints Beer Fest takes place from 12:00 to 3:00, upstairs in Indian Peaks Lodge, with tasty pours from around Colorado's vibrant craft-beer scene, live music by Muleshoe Trio, and a prize giveaway at 3:00 (free entry; 21+ event).Today should be another fun day at your local mountain, with surfaces in beautiful shape from all of the recent snowfall. We saw a trace of snow overnight, and snow is expected to continue throughout the day, with the heav",
+      "notes": "5:29 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Saturday, December 5, 2026.Happy Saturday, skiers and riders! We've got fresh snow, fun festivities, and more terrain to explore, so let's get this weekend rolling!First up, Peaks & Pints Beer Fest is happening today from noon to 3:00 upstairs in Indian Peaks Lodge! Swing by for tasty pours from Colorado's vibrant craft-beer scene, live tunes from Muleshoe Trio, and a prize giveaway at 3:00. Admission is free, and the event is for ages 21 and up.Out on the mountain, conditions are looking mighty nice thanks",
       "reported_at": "2026-12-05T12:29:44Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
       "status": "Open",
       "detail": "Open (2%)",
-      "lifts_open": 8,
+      "lifts_open": 9,
       "lifts_total": 23,
       "runs_open": 7,
       "runs_total": 184,
@@ -87,7 +87,7 @@
       "percent_open": 0.17,
       "surface": null,
       "notes": "It will be cloudy today with the sun fighting to break through this afternoon. Dress for temperatures in the 20’s on mountain and enjoy the bounty of new snow that fell Wednesday night! The Village Express lift opened Wednesday and will offer access to the mountain from the midway station down. Saturday, the Nell Bell lift opens on Aspen Mountain (dedication at 10 a.m.) and the new 26,000 square foot Ullrhof restaurant on Snowmass opens for the season! Safety tip of the day: Do not use lifts or terrain when impaired by alcohol or drugs. Know and Obey the Code. It's Your Responsibility.",
-      "reported_at": "2026-12-05T12:52:00Z",
+      "reported_at": "2026-12-05T13:01:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-05T12:52:00Z",
+      "reported_at": "2026-12-05T13:01:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-05T12:52:00Z",
+      "reported_at": "2026-12-05T13:01:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -132,10 +132,10 @@
       "percent_open": 0.03,
       "surface": null,
       "notes": "VILLAGE EXPRESS TO MIDWAY STATION OPEN. NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cloudy early with peeks of sunshine expected late. High 41F. Winds light and variable. Complimentary s'mores are served daily, 3:30pm, at the Base Village and Mall fire pits. Safety tip of the day: Do not use lifts or terrain when impaired by alcohol or drugs.",
-      "reported_at": "2026-12-05T12:53:00Z",
+      "reported_at": "2026-12-05T13:01:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-05T13:07:39Z",
+  "updated": "2026-12-05T14:27:42Z",
   "source": "OpenSnow resort reports"
 }
