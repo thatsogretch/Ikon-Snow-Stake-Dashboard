@@ -125,17 +125,17 @@
       "detail": "Open (3%)",
       "lifts_open": 5,
       "lifts_total": 20,
-      "runs_open": 5,
+      "runs_open": 6,
       "runs_total": 98,
-      "acres_open": 84,
+      "acres_open": 110,
       "acres_total": 3342,
       "percent_open": 0.03,
       "surface": null,
       "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- partly cloudy skies this morning will give way to occasional snow showers during the afternoon.High 29F. Winds WNW at 5 to 10mph. Chance of snow 50% Drop off equipment to be tuned at any 4-Mtn Sports by closing time, and it's ready by 8am the next day. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
-      "reported_at": "2026-12-05T14:34:00Z",
+      "reported_at": "2026-12-05T17:10:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-05T17:27:35Z",
+  "updated": "2026-12-05T18:24:34Z",
   "source": "OpenSnow resort reports"
 }
