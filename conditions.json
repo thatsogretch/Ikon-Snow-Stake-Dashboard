@@ -18,7 +18,7 @@
     "copper": {
       "status": "Open",
       "detail": "Open (7%)",
-      "lifts_open": 7,
+      "lifts_open": 8,
       "lifts_total": 23,
       "runs_open": 13,
       "runs_total": 162,
@@ -78,7 +78,7 @@
     "aspenmtn": {
       "status": "Open",
       "detail": "Open (17%)",
-      "lifts_open": 2,
+      "lifts_open": 3,
       "lifts_total": 6,
       "runs_open": 14,
       "runs_total": 104,
@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.17,
       "surface": null,
-      "notes": "It will be cloudy today with the sun fighting to break through this afternoon. Dress for temperatures in the 20’s on mountain and enjoy the bounty of new snow that fell Wednesday night! The Village Express lift opened Wednesday and will offer access to the mountain from the midway station down. Saturday, the Nell Bell lift opens on Aspen Mountain (dedication at 10 a.m.) and the new 26,000 square foot Ullrhof restaurant on Snowmass opens for the season! Safety tip of the day: Do not use lifts or terrain when impaired by alcohol or drugs. Know and Obey the Code. It's Your Responsibility.",
-      "reported_at": "2026-12-05T13:01:00Z",
+      "notes": "Light snow returns to Aspen Snowmass, gracing our mountains with another fresh blanket of fun. Come out and celebrate today, a historic day in Aspen Snowmass, as we open the new Nell Bell lift on Aspen Mountain at 10 a.m. We are also opening the ultimate gathering spot in Snowmass; The brand new 26,000 square foot Ullrhof restaurant at the base of the Big Burn. The party gets underway at 12:30 p.m. We are skiers, we are snowboarders, join us and celebrate our lifestyle, together. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each oth",
+      "reported_at": "2026-12-05T14:57:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.03,
       "surface": null,
-      "notes": "VILLAGE EXPRESS TO MIDWAY STATION OPEN. NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cloudy early with peeks of sunshine expected late. High 41F. Winds light and variable. Complimentary s'mores are served daily, 3:30pm, at the Base Village and Mall fire pits. Safety tip of the day: Do not use lifts or terrain when impaired by alcohol or drugs.",
-      "reported_at": "2026-12-05T13:01:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- partly cloudy skies this morning will give way to occasional snow showers during the afternoon.High 29F. Winds WNW at 5 to 10mph. Chance of snow 50% Drop off equipment to be tuned at any 4-Mtn Sports by closing time, and it's ready by 8am the next day. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
+      "reported_at": "2026-12-05T14:34:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-05T14:27:42Z",
+  "updated": "2026-12-05T15:21:53Z",
   "source": "OpenSnow resort reports"
 }
