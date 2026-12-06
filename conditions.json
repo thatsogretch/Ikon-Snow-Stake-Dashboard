@@ -20,44 +20,44 @@
       "detail": "Open (7%)",
       "lifts_open": 8,
       "lifts_total": 23,
-      "runs_open": 13,
+      "runs_open": 14,
       "runs_total": 162,
-      "acres_open": 178,
+      "acres_open": 180,
       "acres_total": 2538,
       "percent_open": 0.07,
       "surface": null,
-      "notes": "Good morning and thanks for tuning into Copper Mountain's Snow Report.Happy to say we received 3 inches! Mostly coming down in the last hour, with precipitation rounding off before 10am. Weather will look a bit chilly with wind as high as 15 mph and gust doubling that. The noon temp will be around 20 degrees with some sun chance during the middle of the day.Be on the lookout for Woodward Express opening up today. As we open more trails, remember to respect rope closures. Get some fresh turns and head down to Snowsation happening at center village at 1pm!",
-      "reported_at": "2026-12-05T12:00:00Z",
+      "notes": "Good morning, Copper Mountain!We received another inch of snow early this morning, bringing our 48-hour snowfall total to 5 inches! Mother Nature seems to be finding her rhythm, and we're excited to see what the rest of the season has in store for us.Today, expect mostly cloudy skies with intermittent snow showers throughout the day and additional accumulations of 2 to 3 inches possible by closing time. It's going to be a cold one, so make sure to charge up those boot heaters and grab your puffy pants! Temperatures will reach a high of 17°F, with wind chill values dipping below zero. Winds wil",
+      "reported_at": "2026-12-06T12:05:00Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
     "winterpark": {
       "status": "Open",
       "detail": "Open (5%)",
-      "lifts_open": 8,
+      "lifts_open": 9,
       "lifts_total": 24,
       "runs_open": 20,
       "runs_total": 171,
       "acres_open": 156,
       "acres_total": 3081,
       "percent_open": 0.05,
-      "surface": "Machine Groomed Packed Powder",
+      "surface": "Powder",
       "notes": null,
-      "reported_at": "2026-12-05T12:19:31Z",
+      "reported_at": "2026-12-06T12:11:25Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
       "status": "Open",
-      "detail": "Open (14%)",
-      "lifts_open": 6,
+      "detail": "Open (16%)",
+      "lifts_open": 5,
       "lifts_total": 10,
-      "runs_open": 9,
+      "runs_open": 10,
       "runs_total": 63,
       "acres_open": null,
       "acres_total": null,
-      "percent_open": 0.14,
-      "surface": null,
-      "notes": "5:29 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Saturday, December 5, 2026.Happy Saturday, skiers and riders! We've got fresh snow, fun festivities, and more terrain to explore, so let's get this weekend rolling!First up, Peaks & Pints Beer Fest is happening today from noon to 3:00 upstairs in Indian Peaks Lodge! Swing by for tasty pours from Colorado's vibrant craft-beer scene, live tunes from Muleshoe Trio, and a prize giveaway at 3:00. Admission is free, and the event is for ages 21 and up.Out on the mountain, conditions are looking mighty nice thanks",
-      "reported_at": "2026-12-05T12:29:44Z",
+      "percent_open": 0.16,
+      "surface": "Machine Groomed",
+      "notes": null,
+      "reported_at": "2026-12-06T12:35:55Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
@@ -71,8 +71,8 @@
       "acres_total": 3741,
       "percent_open": 0.02,
       "surface": "Packed Powder / Machine Made",
-      "notes": "December 5, 2026 - Good Morning Skiers and Riders! This is Laurie with your snow report from 5am for Saturday, Decmeber 5th. Remember the easiest way to get up to date information is on the Ikon Pass app or website. At Mid Mountain, we’ve had 3 new inches of snow in the past 24 hours, with 2.5 inches falling since the mountain closed yesterday. At the Summit, we’ve had 4 new inches of snow in the past 24 hours, with 3.5 inches falling since the mountain closed yesterday. Our Mid mountain base is 11 inches, the temperature is 22 degrees, the winds are 3 miles per hour from the NE, with partly c",
-      "reported_at": "2026-12-05T11:58:04Z",
+      "notes": "December 6, 2026 - Good Morning Skiers and Riders! This is Laurie with your snow report from 5am for Sunday, December 6th. Remember, the easiest way to get up to date information is on the Ikon Pass app or website. At Mid Mountain, we’ve had 0.5 new inches of snow in the past 24 hours, with 0.5 inches falling since the mountain closed yesterday. At the Summit, we’ve had 1 new inch of snow in the past 24 hours, with 1 inch falling since the mountain closed yesterday. Our Mid mountain base is 11 inches, the temperature is 17 degrees, the winds are 2 miles per hour from the SW, with cloudy skies.",
+      "reported_at": "2026-12-06T12:13:21Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-05T13:01:00Z",
+      "reported_at": "2026-12-06T12:55:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-05T18:24:34Z",
+  "updated": "2026-12-06T13:02:01Z",
   "source": "OpenSnow resort reports"
 }
