@@ -12,7 +12,7 @@
       "percent_open": 0.03,
       "surface": "Powder",
       "notes": "We are open for the 2026/27 Season!As A-Basin celebrates its 80th anniversary this winter, the ski area will mark the occasionwith a season-long celebration of the people and culture that have shaped The Legend forgenerations. While much has changed over eight decades, the spirit of A-Basin remains thesame.All season long, join us in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday",
-      "reported_at": "2026-12-05T12:36:10Z",
+      "reported_at": "2026-12-06T12:34:32Z",
       "terrain_url": "https://www.arapahoebasin.com/snow-report/#terrainAndLiftStatus"
     },
     "copper": {
@@ -35,29 +35,29 @@
       "detail": "Open (5%)",
       "lifts_open": 9,
       "lifts_total": 24,
-      "runs_open": 20,
+      "runs_open": 21,
       "runs_total": 171,
-      "acres_open": 156,
+      "acres_open": 162,
       "acres_total": 3081,
       "percent_open": 0.05,
       "surface": "Powder",
       "notes": null,
-      "reported_at": "2026-12-06T12:11:25Z",
+      "reported_at": "2026-12-06T12:12:19Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
       "status": "Open",
       "detail": "Open (16%)",
-      "lifts_open": 5,
+      "lifts_open": 7,
       "lifts_total": 10,
       "runs_open": 10,
       "runs_total": 63,
       "acres_open": null,
       "acres_total": null,
       "percent_open": 0.16,
-      "surface": "Machine Groomed",
-      "notes": null,
-      "reported_at": "2026-12-06T12:35:55Z",
+      "surface": null,
+      "notes": "5:20 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Sunday, December 6, 2026.Welp... Mother Naturedidgrace various elevations in Boulder and Gilpin Counties with snow over the past 24 hours, but apparently forgot to save any for Eldora. Not exactly what we had in mind, but hey, that's mountain weather for you. The good news? About a week and a half into the season, the mountain is in great shape, snowmaking conditions remain favorable, and our hardworking teams are making steady progress toward opening more terrain as quickly and safely as possible.Today's f",
+      "reported_at": "2026-12-06T12:20:18Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
@@ -77,17 +77,17 @@
     },
     "aspenmtn": {
       "status": "Open",
-      "detail": "Open (17%)",
+      "detail": "Open (25%)",
       "lifts_open": 3,
       "lifts_total": 6,
-      "runs_open": 14,
+      "runs_open": 21,
       "runs_total": 104,
-      "acres_open": 142,
+      "acres_open": 207,
       "acres_total": 828,
-      "percent_open": 0.17,
+      "percent_open": 0.25,
       "surface": null,
       "notes": "Light snow returns to Aspen Snowmass, gracing our mountains with another fresh blanket of fun. Come out and celebrate today, a historic day in Aspen Snowmass, as we open the new Nell Bell lift on Aspen Mountain at 10 a.m. We are also opening the ultimate gathering spot in Snowmass; The brand new 26,000 square foot Ullrhof restaurant at the base of the Big Burn. The party gets underway at 12:30 p.m. We are skiers, we are snowboarders, join us and celebrate our lifestyle, together. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each oth",
-      "reported_at": "2026-12-05T14:57:00Z",
+      "reported_at": "2026-12-06T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-05T13:01:00Z",
+      "reported_at": "2026-12-06T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-06T12:55:00Z",
+      "reported_at": "2026-12-06T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.03,
       "surface": null,
-      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- partly cloudy skies this morning will give way to occasional snow showers during the afternoon.High 29F. Winds WNW at 5 to 10mph. Chance of snow 50% Drop off equipment to be tuned at any 4-Mtn Sports by closing time, and it's ready by 8am the next day. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
-      "reported_at": "2026-12-05T17:10:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Drop off equipment to be tuned at any 4-Mtn Sports by closing time, and it's ready by 8am the next day. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
+      "reported_at": "2026-12-06T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-06T13:02:01Z",
+  "updated": "2026-12-06T14:08:10Z",
   "source": "OpenSnow resort reports"
 }
