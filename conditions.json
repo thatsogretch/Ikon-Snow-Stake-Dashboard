@@ -63,7 +63,7 @@
     "steamboat": {
       "status": "Open",
       "detail": "Open (2%)",
-      "lifts_open": 8,
+      "lifts_open": 10,
       "lifts_total": 23,
       "runs_open": 10,
       "runs_total": 184,
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-07T14:48:36Z",
+  "updated": "2026-12-07T17:37:48Z",
   "source": "OpenSnow resort reports"
 }
