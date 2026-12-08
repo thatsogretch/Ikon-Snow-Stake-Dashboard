@@ -2,17 +2,17 @@
   "resorts": {
     "abasin": {
       "status": "Open",
-      "detail": "Open (3%)",
+      "detail": "Open (5%)",
       "lifts_open": 4,
       "lifts_total": 9,
-      "runs_open": 4,
+      "runs_open": 8,
       "runs_total": 147,
       "acres_open": 0,
       "acres_total": 1428,
-      "percent_open": 0.03,
+      "percent_open": 0.05,
       "surface": "Machine Groomed",
       "notes": "We are open for the 2026/27 Season!As A-Basin celebrates its 80th anniversary this winter, the ski area will mark the occasionwith a season-long celebration of the people and culture that have shaped The Legend forgenerations. While much has changed over eight decades, the spirit of A-Basin remains thesame.All season long, join us in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday",
-      "reported_at": "2026-12-07T12:46:43Z",
+      "reported_at": "2026-12-08T12:20:22Z",
       "terrain_url": "https://www.arapahoebasin.com/snow-report/#terrainAndLiftStatus"
     },
     "copper": {
@@ -26,8 +26,8 @@
       "acres_total": 2538,
       "percent_open": 0.07,
       "surface": null,
-      "notes": "The storm that rolled in on Dec. 3 wrapped up yesterday, leaving a mighty inch of fresh snow atop our freshly groomed runs. Today, the skies have cleared, but cold temperatures are here to stay. Expect highs in the teens, with wind chills as low as -16°F. Winds will be light at 5–10 mph out of the north, shifting to the west this afternoon.With more snow on the mountain, we continue to open new terrain for the season. Be sure to explore what's new and stay tuned to our Copper Mountain Terrain Updates channel on Instagram for the latest information on limited skiing opportunities throughout the",
-      "reported_at": "2026-12-07T12:00:00Z",
+      "notes": "Good morning from Copper Mountain!Its going to be a beautiful but chilly day today with sunny skies, temperatures topping out in the teens, and light westerly winds. Our next chance for snow arrives tomorrow, so if you like sunshine, bundle up and get out here to enjoy today's bluebird day!We're continuing to open more terrain as conditions allow, so keep an eye on our trail report or Terrain Updates Instagram channel for the latest. And let's hope for more snow! We're looking forward to expanding our terrain options for all of you as the snow piles up in the coming weeks.As you head out, reme",
+      "reported_at": "2026-12-08T12:00:00Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
     "winterpark": {
@@ -42,7 +42,7 @@
       "percent_open": 0.05,
       "surface": "Packed Powder",
       "notes": null,
-      "reported_at": "2026-12-07T12:08:51Z",
+      "reported_at": "2026-12-08T12:02:27Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -56,8 +56,8 @@
       "acres_total": null,
       "percent_open": 0.17,
       "surface": null,
-      "notes": "5:30 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Monday, December 7, 2026.We had a great weekend at the mountain filled with events, music, and great laps on the hill. Keeping that energy going into this week we’re starting the week off with some blue skies and good snow making temps.Today will bring sunny skies, temperatures in the mid 20s with windchills below 0, and light winds from the Northwest at 5-8 knots.What a better way to start the week off than some turns on snow! Check our website for upcoming events and new terrain updates! Stay warm and see",
-      "reported_at": "2026-12-07T12:29:31Z",
+      "notes": "5:30 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Tuesday, December 8, 2026.Today is looking like it's going to be an absolute bluebird! Grab your friends, grab your gear, and head on up to the mountain for an ideal December ski day.Today will bring sunny skies, temperatures in the mid 20s, and a light breeze from the Northwest. What a better way to start the week off than some turns on some fresh cord Check our website for upcoming events and new terrain updates! Stay warm and we'll see you out there!Need a lift to the lifts? RTD's NB route offers regular",
+      "reported_at": "2026-12-08T12:27:31Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
@@ -71,23 +71,23 @@
       "acres_total": 3741,
       "percent_open": 0.02,
       "surface": "Packed Powder / Machine Made",
-      "notes": "December 7th, 2026 - Good Morning Skiers and Riders! This is Caitlin with your snow report from 5am for Monday, December 7th. Remember, the easiest way to get up to date information is on the Ikon Pass app or website. At Mid Mountain, we’ve had 1 new inch of snow in the past 24 hours, all falling since the mountain closed yesterday. At the Summit, we’ve had ½ an inch of new snow in the past 24 hours. Our Mid mountain base is 10 inches, the temperature is 14 degrees, the winds are 4 miles per hour from the North, with Clear skies. The Summit base is 19 inches, the temperature is 20 degrees, the",
-      "reported_at": "2026-12-07T12:09:15Z",
+      "notes": "December 8th, 2026 - Good Morning Skiers and Riders! This is Caitlin with your snow report from 5am for Tuesday, December 8th. Remember, the easiest way to get up to date information is on the Ikon Pass app or website. Our Mid mountain base is 11 inches, the temperature is 13 degrees, the winds are calm, and the skies are Clear. The Summit base is 18 inches, the temperature is 8 degrees, the winds 4 miles per hour from the SW, with Clear skies. The base temperature is 9 degrees. We will be skiing and riding on 12 lifts, 10 runs, and 92.8 acres on Packed Powder/Machine Made snow. New this seaso",
+      "reported_at": "2026-12-08T12:07:25Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
       "status": "Open",
-      "detail": "Open (27%)",
+      "detail": "Open (28%)",
       "lifts_open": 3,
       "lifts_total": 6,
-      "runs_open": 22,
+      "runs_open": 23,
       "runs_total": 104,
-      "acres_open": 224,
+      "acres_open": 234,
       "acres_total": 828,
-      "percent_open": 0.27,
+      "percent_open": 0.28,
       "surface": null,
-      "notes": "Light snow fell Sunday with some accumulation at the highest elevations at Snowmass. The sun will return this week in Aspen Snowmass with cooler temperatures. Aspen Snowmass celebrates 80 years with a weekend of mountain memories, community traditions, and plenty of reasons to join the party. Coinciding with the 75th annual Wintersköl, the celebration brings torchlight parades, fireworks, and après across all four mountains. Explore eight decades of Aspen Snowmass history, check out the new 80th anniversary newspaper stands and sticker machines at each mountain, and stop by the Aspen Collectio",
-      "reported_at": "2026-12-07T13:35:00Z",
+      "notes": "It will be a sunny December day in Aspen Snowmass today with on mountain temperatures in the teens! We're celebrating eight decades this weekend with a few throwback prices. Lift tickets are $80 on December 12 and 13, across all four mountains. Premium rentals are $80 at Four Mountain Sports, and $19.46 food and drink specials run at dining and après spots December 12–14. Stay close to the action with lodging deals at Limelight Aspen, Limelight Snowmass and The Little Nell using promo code 80YEARS. Deals are subject to availability and restrictions. Safety tip of the day: Stop only where you a",
+      "reported_at": "2026-12-08T13:33:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -96,13 +96,13 @@
       "lifts_open": null,
       "lifts_total": 5,
       "runs_open": null,
-      "runs_total": 122,
+      "runs_total": 117,
       "acres_open": null,
       "acres_total": null,
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-07T13:12:19Z",
+      "reported_at": "2026-12-08T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,25 +117,25 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-07T12:59:00Z",
+      "reported_at": "2026-12-08T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open (7%)",
+      "detail": "Open (4%)",
       "lifts_open": 5,
       "lifts_total": 20,
       "runs_open": 7,
       "runs_total": 98,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": 0.07,
+      "acres_open": 127,
+      "acres_total": 3342,
+      "percent_open": 0.04,
       "surface": null,
-      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cloudy skies with a few snow showers this afternoon. High 24F. Winds light and variable. Chance of snow 30% Complimentary s'mores are served daily, 3:30pm, at the Base Village and mall fire pits. Safety tip of the day: Always Stay in control. You Must Be able to stop or avoid people or objects.",
-      "reported_at": "2026-12-07T12:47:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Sunny. High 28F. Winds light and variable. If renting ski and snowboard equipment from Four Mountain Sports, pick up your gear any time after 2pm the day before - at no extra charge – so you can hit the slopes bright and early the next day! Safety tip of the day: People ahead or downhill of you have the right-of-way. You must avoid them",
+      "reported_at": "2026-12-08T13:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-08T11:04:15Z",
+  "updated": "2026-12-08T13:53:54Z",
   "source": "OpenSnow resort reports"
 }
