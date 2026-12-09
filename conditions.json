@@ -18,7 +18,7 @@
     "copper": {
       "status": "Open",
       "detail": "Open (8%)",
-      "lifts_open": 9,
+      "lifts_open": 11,
       "lifts_total": 23,
       "runs_open": 16,
       "runs_total": 162,
@@ -33,7 +33,7 @@
     "winterpark": {
       "status": "Open",
       "detail": "Open (6%)",
-      "lifts_open": 9,
+      "lifts_open": 7,
       "lifts_total": 24,
       "runs_open": 21,
       "runs_total": 171,
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-09T15:00:49Z",
+  "updated": "2026-12-09T16:51:23Z",
   "source": "OpenSnow resort reports"
 }
