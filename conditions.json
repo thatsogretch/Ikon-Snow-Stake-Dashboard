@@ -2,17 +2,17 @@
   "resorts": {
     "abasin": {
       "status": "Open",
-      "detail": "Open (5%)",
+      "detail": "Open (6%)",
       "lifts_open": 4,
       "lifts_total": 9,
-      "runs_open": 8,
+      "runs_open": 9,
       "runs_total": 147,
       "acres_open": 0,
       "acres_total": 1428,
-      "percent_open": 0.05,
+      "percent_open": 0.06,
       "surface": "Powder / Packed Powder",
       "notes": "We are open for the 2026/27 Season!As A-Basin celebrates its 80th anniversary this winter, the ski area will mark the occasionwith a season-long celebration of the people and culture that have shaped The Legend forgenerations. While much has changed over eight decades, the spirit of A-Basin remains thesame.All season long, join us in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday",
-      "reported_at": "2026-12-09T12:23:42Z",
+      "reported_at": "2026-12-10T13:56:05Z",
       "terrain_url": "https://www.arapahoebasin.com/snow-report/#terrainAndLiftStatus"
     },
     "copper": {
@@ -32,17 +32,17 @@
     },
     "winterpark": {
       "status": "Open",
-      "detail": "Open (13%)",
-      "lifts_open": 10,
+      "detail": "Open (6%)",
+      "lifts_open": 9,
       "lifts_total": 24,
       "runs_open": 21,
-      "runs_total": 168,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": 0.13,
-      "surface": "Machine Groomed",
+      "runs_total": 171,
+      "acres_open": 172,
+      "acres_total": 3081,
+      "percent_open": 0.06,
+      "surface": "Machine Made",
       "notes": null,
-      "reported_at": "2026-12-10T12:13:05Z",
+      "reported_at": "2026-12-10T12:11:41Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -56,23 +56,23 @@
       "acres_total": null,
       "percent_open": 0.17,
       "surface": null,
-      "notes": "7:30 AM update –It's looking like a very blustery day up here, and with temps in the high teens and 20s, the wind chill factor could be significant. For those willing to bundle up and keep skin covered, the reward will be immaculate corduroy, empty slopes and lift mazes, and plenty of parking. And if we need to report a wind hold or lift slowdown, we'll update you here first.--5:30 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Wednesday, December 9, 2026.Today is looking like another fantastic day at your home hill! Grab your friends, grab your gear, and he",
-      "reported_at": "2026-12-09T12:40:20Z",
+      "notes": "5:49 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Thursday, December 10, 2026.We picked up 1 inch of new snow in the last 24 hours. Skies are expected to be mostly sunny with a high near 30. It's forecasted to be windy up top, so it could feel extra chilly. Cover your skin, grab a neck gaiter, and enjoy a sunny weekday on your local hill. We'll post any lift updates here throughout the day.The Scan Challenge is here! Every visit gets you closer to prizes like a $5 friends and family lift ticket, YETI coolers, and fly fishing and backcountry experiences. Si",
+      "reported_at": "2026-12-10T12:49:00Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
       "status": "Open",
       "detail": "Open (4%)",
-      "lifts_open": 10,
+      "lifts_open": 11,
       "lifts_total": 23,
-      "runs_open": 13,
+      "runs_open": 14,
       "runs_total": 184,
-      "acres_open": 132,
+      "acres_open": 135,
       "acres_total": 3741,
       "percent_open": 0.04,
-      "surface": "Packed Powder / Machine Made",
-      "notes": "December 9, 2026 - Good Morning Skiers and Riders! This is Eli with your snow report from 5am for Wednesday, December 9th. Remember the easiest way to get up to date information is on the Ikon Pass app or website. At Mid Mountain, we’ve had 0.5 new inches of snow in the past 24 hours, all of which fell before the mountain closed yesterday. At the Summit, we’ve had 2 new inches of snow in the past 24 hours, with 1 inches falling since the mountain closed yesterday. Our Mid mountain base is 11 inches, the temperature is 19 degrees, the winds are 3 miles per hour from the east-southeast, with clo",
-      "reported_at": "2026-12-09T12:40:27Z",
+      "surface": "Powder",
+      "notes": "December 10, 2026 - Good Morning Skiers and Riders! This is Eli with your snow report from 5am for Thursday, December 10th. Remember the easiest way to get up to date information is on the Ikon Pass app or website. It’s a powder day in the Boat! At Mid Mountain, we’ve had 5 new inches of snow in the past 24 hours, all falling before the mountain closed yesterday. At the Summit, we’ve had 5 new inches of snow in the past 24 hours, with 1 inchefalling since the mountain closed yesterday. Our Mid mountain base is 15 inches, the temperature is 22 degrees, the winds are 3 miles per hour from the no",
+      "reported_at": "2026-12-10T12:37:02Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.28,
       "surface": null,
-      "notes": "There will be a mix of sun and clouds again today and cool temperatures only reaching the low 20’s on mountain. Snowmass’ favorite mountain lunch spot has a new home. With more than twice the seating, four dining concepts under one roof, and the same old-school Snowmass character, the rebuilt Ullrhof is ready for its next chapter. Come check it out at the base of the Big Burn! Safety tip of the day: Look up hill and avoid others before starting downhill or entering a trail. Know the Code. It's Your Responsibility.",
-      "reported_at": "2026-12-09T13:30:00Z",
+      "notes": "There will be partly sunny skies today with on mountain temperatures in the lower 20’s! On December 14, 1946, Friedl Pfeifer and Walter and Elizabeth Paepcke opened Aspen Mountain with the world's longest chairlift and a conviction that a place in the mountains could do more than host a ski resort. It could change how people live. A point of reinvention, post WWII, built on the belief that a place in the mountains could bring together world-class skiing, nature, and culture. This Saturday and Sunday we are celebrating 80 years with $80 lift tickets offering access to all four mountains. Enjoy ",
+      "reported_at": "2026-12-10T13:29:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -102,7 +102,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-09T13:00:00Z",
+      "reported_at": "2026-12-10T12:54:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -117,7 +117,7 @@
       "percent_open": null,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-09T13:10:00Z",
+      "reported_at": "2026-12-10T12:54:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.04,
       "surface": null,
-      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Overcast. A few flurries or snow showers possible. High 26F. Winds W at 10 to 15 mph. The AspenSnowmass app will give you access to everything you need to enjoy your on-mountain experience. Safety tip of the day: Look up hill and avoid others before starting downhill or entering a trail.",
-      "reported_at": "2026-12-09T14:09:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Abundant sunshine. High 37F. Winds light and variable. Have a question or looking for a lost item? Visit our Guest Services desk in the Ticket Pavillion on the mall next to Fanny Hill. Safety tip of the day: You must prevent runaway equiptment.",
+      "reported_at": "2026-12-10T14:10:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-10T12:39:06Z",
+  "updated": "2026-12-10T14:58:09Z",
   "source": "OpenSnow resort reports"
 }
