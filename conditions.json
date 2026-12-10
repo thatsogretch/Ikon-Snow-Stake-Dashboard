@@ -26,23 +26,23 @@
       "acres_total": 2538,
       "percent_open": 0.08,
       "surface": null,
-      "notes": "Good morning everybody, here's your Copper Snow Report for Wednesday, December 9th.A trace of new snow to mention this morning, with Mother Nature getting some flurries going around 4am. Light snowfall is expected to continue off and on throughout the day with minimal accumulations expected. If you were with us on the hill yesterday, you know that the current story is about the cold. Expect more cold temps today, with blustery winds out of the west gusting close to 40mph. This will drive wind chills down below 0F. It'll be a good idea to cover exposed skin and warm up occasionally inside.We co",
-      "reported_at": "2026-12-09T12:00:00Z",
+      "notes": "Happy Thursday!Yesterday, someone shook the snow globe, and it kept on snowing throughout the day. We recorded 3 inches of new snow in the last 24 hours.Today should be mostly sunny, with a high near 26°F and light winds out of the west, with some gusts in the 20s.We're continuing to open more terrain as conditions allow, so keep an eye on our trail report or Terrain Updates Instagram channel for the latest updates.As you head out, remember to always ski and ride within your ability, obey all posted signs and closures, and be aware of those around you. Conditions can change throughout the day,",
+      "reported_at": "2026-12-10T11:57:26Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
     "winterpark": {
       "status": "Open",
-      "detail": "Open (6%)",
-      "lifts_open": 7,
+      "detail": "Open (13%)",
+      "lifts_open": 10,
       "lifts_total": 24,
       "runs_open": 21,
-      "runs_total": 171,
-      "acres_open": 172,
-      "acres_total": 3081,
-      "percent_open": 0.06,
-      "surface": "Machine Made",
+      "runs_total": 168,
+      "acres_open": null,
+      "acres_total": null,
+      "percent_open": 0.13,
+      "surface": "Machine Groomed",
       "notes": null,
-      "reported_at": "2026-12-09T12:09:44Z",
+      "reported_at": "2026-12-10T12:13:05Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-09T16:51:23Z",
+  "updated": "2026-12-10T12:39:06Z",
   "source": "OpenSnow resort reports"
 }
