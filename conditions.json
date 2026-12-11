@@ -99,10 +99,10 @@
       "runs_total": 117,
       "acres_open": null,
       "acres_total": null,
-      "percent_open": null,
+      "percent_open": 0.33,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-11T12:51:00Z",
+      "reported_at": "2026-12-11T10:39:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -114,10 +114,10 @@
       "runs_total": 44,
       "acres_open": null,
       "acres_total": null,
-      "percent_open": null,
+      "percent_open": 0.76,
       "surface": null,
       "notes": null,
-      "reported_at": "2026-12-11T17:36:00Z",
+      "reported_at": "2026-12-11T10:32:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-11T19:27:20Z",
+  "updated": "2026-12-11T23:39:45Z",
   "source": "OpenSnow resort reports"
 }
