@@ -92,7 +92,7 @@
     },
     "highlands": {
       "status": "Closed",
-      "detail": "Opening Dec 12",
+      "detail": null,
       "lifts_open": null,
       "lifts_total": 5,
       "runs_open": null,
@@ -107,7 +107,7 @@
     },
     "buttermilk": {
       "status": "Closed",
-      "detail": "Opening Dec 12",
+      "detail": null,
       "lifts_open": null,
       "lifts_total": 5,
       "runs_open": null,
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-11T23:39:45Z",
+  "updated": "2026-12-12T08:28:07Z",
   "source": "OpenSnow resort reports"
 }
