@@ -48,7 +48,7 @@
     "eldora": {
       "status": "Open",
       "detail": "Open (19%)",
-      "lifts_open": 7,
+      "lifts_open": 8,
       "lifts_total": 10,
       "runs_open": 12,
       "runs_total": 63,
@@ -92,17 +92,17 @@
     },
     "highlands": {
       "status": "Open",
-      "detail": "Open (27%)",
+      "detail": "Open (29%)",
       "lifts_open": 4,
       "lifts_total": 5,
-      "runs_open": 36,
+      "runs_open": 40,
       "runs_total": 117,
-      "acres_open": 280,
+      "acres_open": 295,
       "acres_total": 1024,
-      "percent_open": 0.27,
+      "percent_open": 0.29,
       "surface": null,
       "notes": "Opening day is here. Aspen Highlands opens today for the 2026-2027 season. Celebrate at Merry-Go-Round from 12:30 to 3:30pm for our 80th Birthday Kickoff, presented by Aspen Vodka. Early season conditions exist. Ski and ride with care, and respect all trail closures",
-      "reported_at": "2026-12-12T12:59:00Z",
+      "reported_at": "2026-12-12T16:02:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -116,26 +116,26 @@
       "acres_total": 472,
       "percent_open": 0.86,
       "surface": null,
-      "notes": "Opening day is here. Buttermilk opens today for the 2026-2027 season with 400 acres of terrain off Summit Express, Tiehack Express, West Buttermilk Express to mid-station, Panda Peak, and the Magic Carpet. Small park features are set up in Red's Rover Park. It's also Chocolate Day, with 7 different chocolate stations throughout the day. Uphill: The Main and Tiehack routes are open. The West Buttermilk route is closed until its parking lot opens. Early season conditions exist. Ski and ride with care, and respect all trail closures.",
-      "reported_at": "2026-12-12T13:02:00Z",
+      "notes": "6°F°C Precipitation: 7% Humidity: 75% Wind: 2 mph Weather Saturday 7:00 AM Partly sunny Opening day is here. Buttermilk opens today for the 2026-2027 season with 400 acres of terrain off Summit Express, Tiehack Express, West Buttermilk Express to mid-station, Panda Peak, and the Magic Carpet. Small park features are set up in Red's Rover Park. It's also Chocolate Day, with 7 different chocolate stations throughout the day. Uphill: The Main and Tiehack routes are open. The West Buttermilk route is closed until its parking lot opens. Early season conditions exist. Ski and ride with care, and res",
+      "reported_at": "2026-12-12T14:56:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open (7%)",
+      "detail": "Open (6%)",
       "lifts_open": 7,
       "lifts_total": 20,
-      "runs_open": 11,
+      "runs_open": 10,
       "runs_total": 98,
-      "acres_open": 247,
+      "acres_open": 203,
       "acres_total": 3342,
-      "percent_open": 0.07,
+      "percent_open": 0.06,
       "surface": null,
       "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cold, mostly cloudy skies and light winds will keep the 3-5 inches of very fluffy overnight powder and the past day's 7 inches skiing soft and dry all day. Safety tip of the day: Keep off closed trails and out of closed areas.",
-      "reported_at": "2026-12-12T14:56:00Z",
+      "reported_at": "2026-12-12T15:00:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-12T15:10:15Z",
+  "updated": "2026-12-12T16:40:03Z",
   "source": "OpenSnow resort reports"
 }
