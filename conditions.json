@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.28,
       "surface": null,
-      "notes": "There will be partly sunny skies today with on mountain temperatures in the lower 20’s! On December 14, 1946, Friedl Pfeifer and Walter and Elizabeth Paepcke opened Aspen Mountain with the world's longest chairlift and a conviction that a place in the mountains could do more than host a ski resort. It could change how people live. A point of reinvention, post WWII, built on the belief that a place in the mountains could bring together world-class skiing, nature, and culture. This Saturday and Sunday we are celebrating 80 years with $80 lift tickets offering access to all four mountains. Enjoy ",
-      "reported_at": "2026-12-12T13:00:00Z",
+      "notes": "Aspen Highlands and Buttermilk ARE OPEN! Tons of terrain opens today in Aspen Snowmass including more than 400 acres at Aspen Highlands featuring the Highland Bowl around noon! Buttermilk opens with more than 400 acres including Tiehack and most of the terrain around the Summit Express lift. The beginner areas will also be open. The West Buttermilk parking area remains closed. Snowmass opens up the big Burn at 9 a.m. featuring Sneaky’s and Mick’s Gully and Up 4 Pizza! Adams Avenue also opens for the season. It is going to be a fabulous day in Aspen Snowmass with lift tickets this weekend only ",
+      "reported_at": "2026-12-12T14:46:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -122,20 +122,20 @@
     },
     "snowmass": {
       "status": "Open",
-      "detail": "Open (4%)",
-      "lifts_open": 5,
+      "detail": "Open (7%)",
+      "lifts_open": 7,
       "lifts_total": 20,
-      "runs_open": 7,
+      "runs_open": 11,
       "runs_total": 98,
-      "acres_open": 127,
+      "acres_open": 247,
       "acres_total": 3342,
-      "percent_open": 0.04,
+      "percent_open": 0.07,
       "surface": null,
-      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Safety tip of the day:",
-      "reported_at": "2026-12-12T12:57:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cold, mostly cloudy skies and light winds will keep the 3-5 inches of very fluffy overnight powder and the past day's 7 inches skiing soft and dry all day. Safety tip of the day: Keep off closed trails and out of closed areas.",
+      "reported_at": "2026-12-12T14:56:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-12T14:01:01Z",
+  "updated": "2026-12-12T15:10:15Z",
   "source": "OpenSnow resort reports"
 }
