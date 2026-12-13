@@ -62,17 +62,17 @@
     },
     "steamboat": {
       "status": "Open",
-      "detail": "Open (4%)",
-      "lifts_open": 11,
+      "detail": "Open (5%)",
+      "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 15,
+      "runs_open": 18,
       "runs_total": 184,
-      "acres_open": 135,
-      "acres_total": 3741,
-      "percent_open": 0.04,
+      "acres_open": null,
+      "acres_total": null,
+      "percent_open": 0.05,
       "surface": "Powder",
-      "notes": "December 12, 2026- Good Morning Skiers and Riders! This is Laurie with your snow report from 5am for Saturday, December 12th. Remember, the easiest way to get up to date information is on the Ikon Pass app or website. It’s a powder day in the Boat! At Mid Mountain, we’ve had 10 new inches of snow in the past 24 hours, with 10 inches falling since the mountain closed yesterday. At the Summit, we’ve had 13 new inches of snow in the past 24 hours, with12.5 inches falling since the mountain closed yesterday. Our Mid mountain base is 20 inches, the temperature is 9 degrees, the winds are 1 mile per",
-      "reported_at": "2026-12-12T11:56:57Z",
+      "notes": null,
+      "reported_at": "2026-12-13T11:59:18Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-12T18:06:52Z",
+  "updated": "2026-12-13T12:09:12Z",
   "source": "OpenSnow resort reports"
 }
