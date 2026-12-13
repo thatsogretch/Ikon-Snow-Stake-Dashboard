@@ -101,8 +101,8 @@
       "acres_total": 1024,
       "percent_open": 0.8,
       "surface": null,
-      "notes": "Opening day is here. Aspen Highlands opens today for the 2026-2027 season. Celebrate at Merry-Go-Round from 12:30 to 3:30pm for our 80th Birthday Kickoff, presented by Aspen Vodka. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Tip of the Day: Keep off closed trails and out of closed areas.",
-      "reported_at": "2026-12-13T12:59:00Z",
+      "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Tip of the Day: People ahead or downhill of you have the right-of-way. You must avoid them.",
+      "reported_at": "2026-12-13T15:18:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-13T15:12:25Z",
+  "updated": "2026-12-13T16:40:07Z",
   "source": "OpenSnow resort reports"
 }
