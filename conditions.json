@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.35,
       "surface": null,
-      "notes": "Aspen Highlands and Buttermilk ARE OPEN! Tons of terrain opens today in Aspen Snowmass including more than 400 acres at Aspen Highlands featuring the Highland Bowl around noon! Buttermilk opens with more than 400 acres including Tiehack and most of the terrain around the Summit Express lift. The beginner areas will also be open. The West Buttermilk parking area remains closed. Snowmass opens up the big Burn at 9 a.m. featuring Sneaky’s and Mick’s Gully and Up 4 Pizza! Adams Avenue also opens for the season. It is going to be a fabulous day in Aspen Snowmass with lift tickets this weekend only ",
-      "reported_at": "2026-12-13T12:59:00Z",
+      "notes": "All four mountains are open featuring more than 1,800 acres of terrain! Expect sunshine today with chilly temperatures. The snow is fantastic, what are you waiting for? We continue our 80th anniversary on-mountain celebrations at Aspen Mountain today with a party up at the Sundeck and a full band on the Backyard patio at Buttermilk Mountain Lodge. Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. Know the Code. It's Your Responsibility.",
+      "reported_at": "2026-12-13T14:39:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -116,8 +116,8 @@
       "acres_total": 472,
       "percent_open": 0.86,
       "surface": null,
-      "notes": "6°F°C Precipitation: 7% Humidity: 75% Wind: 2 mph Weather Saturday 7:00 AM Partly sunny Opening day is here. Buttermilk opens today for the 2026-2027 season with 400 acres of terrain off Summit Express, Tiehack Express, West Buttermilk Express to mid-station, Panda Peak, and the Magic Carpet. Small park features are set up in Red's Rover Park. It's also Chocolate Day, with 7 different chocolate stations throughout the day. Uphill: The Main and Tiehack routes are open. The West Buttermilk route is closed until its parking lot opens. Early season conditions exist. Ski and ride with care, and res",
-      "reported_at": "2026-12-13T12:59:00Z",
+      "notes": "-3 °F°C Precipitation: 5% Humidity: 76% Wind: 2 mph Weather Sunday 6:00 AM Partly cloudy Summit Express, Tiehack Express, West Buttermilk Express to mid-station, Panda Peak, and the Magic Carpet are open . Small park features are set up in Red's Rover Park. Uphill: The Main and Tiehack routes are open. The West Buttermilk route is closed until its parking lot opens. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. Runs groome",
+      "reported_at": "2026-12-13T14:05:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -125,17 +125,17 @@
       "detail": "Open (11%)",
       "lifts_open": 8,
       "lifts_total": 20,
-      "runs_open": 17,
+      "runs_open": 18,
       "runs_total": 98,
-      "acres_open": 362,
+      "acres_open": 367,
       "acres_total": 3342,
       "percent_open": 0.11,
       "surface": null,
-      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Safety tip of the day: Keep off closed trails and out of closed areas.",
-      "reported_at": "2026-12-13T12:59:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cold sunshine and yesterday’s 1-2 inch refresh will keep groomers edgeable but generally firm, with limited soft snow off-piste. Four-Mountain Sports have all the latest ski and snowboard brands available for rental or purchase, with numerous convenient locations. Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant.",
+      "reported_at": "2026-12-13T14:36:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-13T14:00:35Z",
+  "updated": "2026-12-13T15:12:25Z",
   "source": "OpenSnow resort reports"
 }
