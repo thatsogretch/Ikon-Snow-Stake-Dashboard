@@ -17,14 +17,14 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (15%)",
+      "detail": "Open (16%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 30,
+      "runs_open": 31,
       "runs_total": 162,
-      "acres_open": 383,
+      "acres_open": 396,
       "acres_total": 2538,
-      "percent_open": 0.15,
+      "percent_open": 0.16,
       "surface": null,
       "notes": "There is nothing quite like a fresh inch of snow to kick off a new week!Today, expect temperatures to remain cold as the tail end of this cold front moves through Colorado. Midday highs will reach the low teens, accompanied by light northwest winds. Flurries will continue throughout the morning, with another inch of snow possible.Be sure to check out the Sierra lift today, with access to the popular intermediate trail, Timber Ridge. With the two sides of the mountain now connected, guests can also enjoy an Easy Way Down from the top of the American Eagle lift.To stay up to date on the latest t",
       "reported_at": "2026-12-14T12:00:00Z",
@@ -123,19 +123,19 @@
     "snowmass": {
       "status": "Open",
       "detail": "Open (20%)",
-      "lifts_open": 9,
+      "lifts_open": 10,
       "lifts_total": 20,
-      "runs_open": 29,
+      "runs_open": 31,
       "runs_total": 98,
-      "acres_open": 652,
+      "acres_open": 673,
       "acres_total": 3342,
       "percent_open": 0.2,
       "surface": null,
       "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather-Generally cloudy. High 18F. Winds WNW at 5 to 10 mph Happy 80th Anniversary Aspen Snowmass! Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: Do not use lifts or tereain when impaired by alcohol or drugs.",
-      "reported_at": "2026-12-14T17:15:00Z",
+      "reported_at": "2026-12-14T17:38:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-14T17:42:59Z",
+  "updated": "2026-12-14T19:30:01Z",
   "source": "OpenSnow resort reports"
 }
