@@ -17,14 +17,14 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (16%)",
+      "detail": "Open (14%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 30,
+      "runs_open": 28,
       "runs_total": 162,
-      "acres_open": 395,
+      "acres_open": 354,
       "acres_total": 2538,
-      "percent_open": 0.16,
+      "percent_open": 0.14,
       "surface": null,
       "notes": "There is nothing quite like a fresh inch of snow to kick off a new week!Today, expect temperatures to remain cold as the tail end of this cold front moves through Colorado. Midday highs will reach the low teens, accompanied by light northwest winds. Flurries will continue throughout the morning, with another inch of snow possible.Be sure to check out the Sierra lift today, with access to the popular intermediate trail, Timber Ridge. With the two sides of the mountain now connected, guests can also enjoy an Easy Way Down from the top of the American Eagle lift.To stay up to date on the latest t",
       "reported_at": "2026-12-14T12:00:00Z",
@@ -37,12 +37,12 @@
       "lifts_total": 24,
       "runs_open": 30,
       "runs_total": 171,
-      "acres_open": 247,
+      "acres_open": 251,
       "acres_total": 3081,
       "percent_open": 0.08,
       "surface": "Machine Made",
       "notes": null,
-      "reported_at": "2026-12-14T12:09:29Z",
+      "reported_at": "2026-12-14T15:01:38Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -65,7 +65,7 @@
       "detail": "Open (8%)",
       "lifts_open": 11,
       "lifts_total": 23,
-      "runs_open": 24,
+      "runs_open": 25,
       "runs_total": 184,
       "acres_open": 310,
       "acres_total": 3741,
@@ -101,8 +101,8 @@
       "acres_total": 1024,
       "percent_open": 0.8,
       "surface": null,
-      "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Tip of the Day: People ahead or downhill of you have the right-of-way. You must avoid them.",
-      "reported_at": "2026-12-14T13:01:00Z",
+      "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Safety Tip of the Day: Stop only where you are visible from above and do not restrict traffic.",
+      "reported_at": "2026-12-14T14:04:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -116,8 +116,8 @@
       "acres_total": 472,
       "percent_open": 0.88,
       "surface": null,
-      "notes": "Summit Express, Tiehack Express, West Buttermilk Express to mid-station, Panda Peak, and the Magic Carpet are open . Small park features are set up in Red's Rover Park. Uphill: The Main and Tiehack routes are open. The West Buttermilk route is closed until its parking lot opens. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant. Runs groomed after 5am: Homestead Road, Columbine , and Midway Avenue.",
-      "reported_at": "2026-12-14T13:01:00Z",
+      "notes": "8°F Precipitation: 10% Humidity: 86% Wind: 3 mph Mostly cloudy West Buttermilk Parking and Uphill Route NOW OPEN. All lifts open top to bottom with small park features set up in Red's Rover Park. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: Do not use lifts or terrain when inpaired by alcohol or drugs. Runs groomed after 5am: Homestead Road, Panda Hill, Columbine , and Midway Avenue. Relax... It's Buttermilk.",
+      "reported_at": "2026-12-14T14:49:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.22,
       "surface": null,
-      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather- Cold sunshine and yesterday’s 1-2 inch refresh will keep groomers edgeable but generally firm, with limited soft snow off-piste. Four-Mountain Sports have all the latest ski and snowboard brands available for rental or purchase, with numerous convenient locations. Safety tip of the day: You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant.",
-      "reported_at": "2026-12-14T12:56:00Z",
+      "notes": "VILLAGE EXPRESS OPEN TO THE TOP! NO BEGINNER SKIING OFF VILLAGE EXPRESS CHAIR AT THIS TIME. Weather-Generally cloudy. High 18F. Winds WNW at 5 to 10 mph Happy 80th Anniversary Aspen Snowmass! Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: Do not use lifts or tereain when impaired by alcohol or drugs.",
+      "reported_at": "2026-12-14T14:13:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-14T13:57:41Z",
+  "updated": "2026-12-14T15:58:02Z",
   "source": "OpenSnow resort reports"
 }
