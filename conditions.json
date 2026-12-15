@@ -20,9 +20,9 @@
       "detail": "Open (16%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 31,
+      "runs_open": 33,
       "runs_total": 162,
-      "acres_open": 394,
+      "acres_open": 415,
       "acres_total": 2538,
       "percent_open": 0.16,
       "surface": null,
@@ -65,7 +65,7 @@
       "detail": "Open (11%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 34,
+      "runs_open": 35,
       "runs_total": 184,
       "acres_open": 399,
       "acres_total": 3741,
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-15T17:34:01Z",
+  "updated": "2026-12-15T18:52:06Z",
   "source": "OpenSnow resort reports"
 }
