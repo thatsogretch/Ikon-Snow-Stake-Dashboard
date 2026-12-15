@@ -17,14 +17,14 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (14%)",
+      "detail": "Open (16%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 28,
+      "runs_open": 31,
       "runs_total": 162,
-      "acres_open": 354,
+      "acres_open": 394,
       "acres_total": 2538,
-      "percent_open": 0.14,
+      "percent_open": 0.16,
       "surface": null,
       "notes": "We picked up 2 inches of fluffy new snow overnight! Snowfall will taper off this morning, with decreasing clouds and increasing sunshine throughout the day. Temperatures will climb into the low 20s, which will feel downright tropical after the last few days of subzero temps! You're still going to want to layer up though. Westerly winds averaging 10–15 mph with gusts into the 20s will keep it feeling brisk out there.Snow is expected to move back in this evening, so fingers crossed for another fresh coating and some soft turns tomorrow morning!We're continuing to open new terrain as conditions a",
       "reported_at": "2026-12-15T12:00:00Z",
@@ -35,14 +35,14 @@
       "detail": "Open (8%)",
       "lifts_open": 12,
       "lifts_total": 24,
-      "runs_open": 30,
+      "runs_open": 32,
       "runs_total": 171,
-      "acres_open": 251,
+      "acres_open": 257,
       "acres_total": 3081,
       "percent_open": 0.08,
       "surface": "Powder",
       "notes": null,
-      "reported_at": "2026-12-15T13:15:24Z",
+      "reported_at": "2026-12-15T16:55:24Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -65,7 +65,7 @@
       "detail": "Open (11%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 35,
+      "runs_open": 34,
       "runs_total": 184,
       "acres_open": 399,
       "acres_total": 3741,
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-15T15:44:10Z",
+  "updated": "2026-12-15T17:34:01Z",
   "source": "OpenSnow resort reports"
 }
