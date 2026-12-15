@@ -12,7 +12,7 @@
       "percent_open": 0.05,
       "surface": "Variable Conditions",
       "notes": "We are open for the 2026/27 Season!As A-Basin celebrates its 80th anniversary this winter, the ski area will mark the occasionwith a season-long celebration of the people and culture that have shaped The Legend forgenerations. While much has changed over eight decades, the spirit of A-Basin remains thesame.All season long, join us in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday",
-      "reported_at": "2026-12-15T12:30:42Z",
+      "reported_at": "2026-12-15T14:26:20Z",
       "terrain_url": "https://www.arapahoebasin.com/snow-report/#terrainAndLiftStatus"
     },
     "copper": {
@@ -20,9 +20,9 @@
       "detail": "Open (14%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 29,
+      "runs_open": 28,
       "runs_total": 162,
-      "acres_open": 367,
+      "acres_open": 354,
       "acres_total": 2538,
       "percent_open": 0.14,
       "surface": null,
@@ -63,9 +63,9 @@
     "steamboat": {
       "status": "Open",
       "detail": "Open (11%)",
-      "lifts_open": 11,
+      "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 26,
+      "runs_open": 35,
       "runs_total": 184,
       "acres_open": 399,
       "acres_total": 3741,
@@ -101,8 +101,8 @@
       "acres_total": 1024,
       "percent_open": 0.82,
       "surface": null,
-      "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Safety Tip of the Day: Do not use lifts when impaired by alcohol or drugs.",
-      "reported_at": "2026-12-15T12:57:00Z",
+      "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Safety Tip of the Day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
+      "reported_at": "2026-12-15T14:25:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -110,14 +110,14 @@
       "detail": "Open (87%)",
       "lifts_open": 5,
       "lifts_total": 5,
-      "runs_open": 35,
+      "runs_open": 36,
       "runs_total": 44,
       "acres_open": 409,
       "acres_total": 472,
       "percent_open": 0.87,
       "surface": null,
-      "notes": "8°F Precipitation: 10% Humidity: 86% Wind: 3 mph Mostly cloudy West Buttermilk Parking and Uphill Route NOW OPEN. All lifts open top to bottom with small park features set up in Red's Rover Park. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: Do not use lifts or terrain when inpaired by alcohol or drugs. Runs groomed after 5am: Homestead Road, Panda Hill, Columbine , and Midway Avenue. Relax... It's Buttermilk.",
-      "reported_at": "2026-12-15T12:57:00Z",
+      "notes": "14 °F°C Precipitation: 10% Humidity: 89% Wind: 3 mph Weather Tuesday 6:00 AM Mostly cloudy West Buttermilk Parking and Uphill Route NOW OPEN. All lifts open top to bottom with small park features set up in Red's Rover Park. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: If you are involved in a collision or incident, share your contact information with each other and a ski area employee. Relax... It's Buttermilk.",
+      "reported_at": "2026-12-15T14:33:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.23,
       "surface": null,
-      "notes": "Weather-Generally cloudy. High 18F. Winds WNW at 5 to 10 mph Happy 80th Anniversary Aspen Snowmass! Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Safety tip of the day: Do not use lifts or tereain when impaired by alcohol or drugs.",
-      "reported_at": "2026-12-15T13:02:00Z",
+      "notes": "Weather-Cloudy skies early, followed by partial clearing. High 31F. Winds WNW at 5 to 10 mph. Why struggle with your skis and snowboards? Drop your equipment at the corral at the end of the mall or at Base Village, and use the intermountain transfer service. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
+      "reported_at": "2026-12-15T14:05:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-15T13:44:36Z",
+  "updated": "2026-12-15T15:44:10Z",
   "source": "OpenSnow resort reports"
 }
