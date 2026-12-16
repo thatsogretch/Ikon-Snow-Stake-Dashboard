@@ -92,14 +92,14 @@
     },
     "highlands": {
       "status": "Open",
-      "detail": "Open (75%)",
+      "detail": "Open (82%)",
       "lifts_open": 4,
       "lifts_total": 5,
       "runs_open": 91,
-      "runs_total": 122,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": 0.75,
+      "runs_total": 117,
+      "acres_open": 839,
+      "acres_total": 1024,
+      "percent_open": 0.82,
       "surface": null,
       "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Safety Tip of the Day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
       "reported_at": "2026-12-16T12:45:00Z",
@@ -107,14 +107,14 @@
     },
     "buttermilk": {
       "status": "Open",
-      "detail": "Open (82%)",
+      "detail": "Open (87%)",
       "lifts_open": 5,
-      "lifts_total": 8,
+      "lifts_total": 5,
       "runs_open": 36,
       "runs_total": 44,
-      "acres_open": null,
-      "acres_total": null,
-      "percent_open": 0.82,
+      "acres_open": 409,
+      "acres_total": 472,
+      "percent_open": 0.87,
       "surface": null,
       "notes": "14 °F°C Precipitation: 10% Humidity: 89% Wind: 3 mph Weather Tuesday 6:00 AM Mostly cloudy West Buttermilk Parking and Uphill Route NOW OPEN. All lifts open top to bottom with small park features set up in Red's Rover Park. Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: If you are involved in a collision or incident, share your contact information with each other and a ski area employee. Relax... It's Buttermilk.",
       "reported_at": "2026-12-16T12:39:00Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-16T14:54:31Z",
+  "updated": "2026-12-16T15:45:14Z",
   "source": "OpenSnow resort reports"
 }
