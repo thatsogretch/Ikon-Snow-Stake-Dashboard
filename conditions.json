@@ -17,14 +17,14 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (17%)",
+      "detail": "Open (19%)",
       "lifts_open": 13,
       "lifts_total": 23,
-      "runs_open": 34,
+      "runs_open": 37,
       "runs_total": 162,
-      "acres_open": 419,
+      "acres_open": 474,
       "acres_total": 2538,
-      "percent_open": 0.17,
+      "percent_open": 0.19,
       "surface": null,
       "notes": "Good morning everybody, we've got some more snow to talk about!3\" of new snow to report this morning, with most of that falling since the lifts closed yesterday afternoon. Mother Nature is still cranking out some decent snowfall as of 5am, so we expect those totals to climb over the next few hours. Snowfall should taper off for the most part by mid-morning, eventually giving way to sunshine. Temps will stay cold, hovering in the single digits at mid-mountain. Winds will be blustery out of the WNW with gusts to 30mph possible.Ski Patrol is continuing to open new terrain as conditions allow, so ",
       "reported_at": "2026-12-16T12:00:00Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-16T16:45:39Z",
+  "updated": "2026-12-16T17:39:51Z",
   "source": "OpenSnow resort reports"
 }
