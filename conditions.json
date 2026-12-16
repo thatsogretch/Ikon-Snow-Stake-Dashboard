@@ -77,14 +77,14 @@
     },
     "aspenmtn": {
       "status": "Open",
-      "detail": "Open (46%)",
+      "detail": "Open (38%)",
       "lifts_open": 5,
-      "lifts_total": 6,
+      "lifts_total": 8,
       "runs_open": 39,
       "runs_total": 104,
-      "acres_open": 381,
-      "acres_total": 828,
-      "percent_open": 0.46,
+      "acres_open": null,
+      "acres_total": null,
+      "percent_open": 0.38,
       "surface": null,
       "notes": "It will be partly cloudy today and cool with on mountain high temperatures in the teens. New terrain continues to open as we have nearly 2,400 acres of skiable terrain across all four mountains! Every meal on the mountain could come with something extra. Tap your Aspen Card when you dine at an Aspen Snowmass resort restaurant for a chance to win in the new Tap-to-Win Sweepstakes. Entries run weekly throughout the season, so every visit is another chance to take home a prize. Bring your appetite and your Aspen card. Safety tip of the day: If you are involved in a collision or incident, share yo",
       "reported_at": "2026-12-16T13:08:00Z",
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.23,
       "surface": null,
-      "notes": "Weather-Cloudy skies early, followed by partial clearing. High 31F. Winds WNW at 5 to 10 mph. Why struggle with your skis and snowboards? Drop your equipment at the corral at the end of the mall or at Base Village, and use the intermountain transfer service. Safety tip of the day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
-      "reported_at": "2026-12-16T13:04:00Z",
+      "notes": "Weather-Partly cloudy skies. High 22F. Winds light and variable. Drop off equipment to be tuned at any 4-Mtn Sports by closing time, and it's ready by 8am the next day. Safety tip of the day: Always Stay in control. You Must Be able to stop or avoid people or objects.",
+      "reported_at": "2026-12-16T14:15:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-16T13:59:21Z",
+  "updated": "2026-12-16T14:54:31Z",
   "source": "OpenSnow resort reports"
 }
