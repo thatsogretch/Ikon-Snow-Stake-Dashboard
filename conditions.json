@@ -33,7 +33,7 @@
     "winterpark": {
       "status": "Open",
       "detail": "Open (9%)",
-      "lifts_open": 12,
+      "lifts_open": 11,
       "lifts_total": 24,
       "runs_open": 33,
       "runs_total": 171,
@@ -92,14 +92,14 @@
     },
     "highlands": {
       "status": "Open",
-      "detail": "Open (82%)",
+      "detail": "Open (46%)",
       "lifts_open": 4,
       "lifts_total": 5,
-      "runs_open": 91,
+      "runs_open": 59,
       "runs_total": 117,
-      "acres_open": 839,
+      "acres_open": 470,
       "acres_total": 1024,
-      "percent_open": 0.82,
+      "percent_open": 0.46,
       "surface": null,
       "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Safety Tip of the Day: If you are involved in a collision or incident, share your contact information with each other and a ski area employee.",
       "reported_at": "2026-12-16T12:45:00Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-16T15:45:14Z",
+  "updated": "2026-12-16T16:45:39Z",
   "source": "OpenSnow resort reports"
 }
