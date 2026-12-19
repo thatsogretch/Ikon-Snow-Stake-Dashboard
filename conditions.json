@@ -3,7 +3,7 @@
     "abasin": {
       "status": "Open",
       "detail": "Open (7%)",
-      "lifts_open": 4,
+      "lifts_open": 5,
       "lifts_total": 9,
       "runs_open": 10,
       "runs_total": 147,
@@ -17,14 +17,14 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (26%)",
+      "detail": "Open (27%)",
       "lifts_open": 15,
       "lifts_total": 23,
-      "runs_open": 56,
+      "runs_open": 57,
       "runs_total": 162,
-      "acres_open": 666,
+      "acres_open": 675,
       "acres_total": 2538,
-      "percent_open": 0.26,
+      "percent_open": 0.27,
       "surface": null,
       "notes": "Good Morning, no new snow to report for Saturday but we do have a snow chance later on in the week. Today's weather looks to be blustery, with west winds around 20 mph and gust doubling that in the afternoon. Temperatures climb above 25 degrees in the afternoon with sunshine accompanying those warm temps.Be on the lookout for trails opening and potential directed skiing in some of our 'almost ready' terrain. Along with the U.S. Grand Prix happening at the Superpipe. Check out Copper Mountain's Instagram channel where they will announce real time updates when terrain opens across the mountain.H",
       "reported_at": "2026-12-19T12:02:46Z",
@@ -33,16 +33,16 @@
     "winterpark": {
       "status": "Open",
       "detail": "Open (15%)",
-      "lifts_open": 16,
+      "lifts_open": 17,
       "lifts_total": 24,
-      "runs_open": 49,
+      "runs_open": 51,
       "runs_total": 171,
-      "acres_open": 467,
+      "acres_open": 475,
       "acres_total": 3081,
       "percent_open": 0.15,
       "surface": "Packed Powder",
       "notes": null,
-      "reported_at": "2026-12-19T12:08:48Z",
+      "reported_at": "2026-12-19T16:22:52Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -92,17 +92,17 @@
     },
     "highlands": {
       "status": "Open",
-      "detail": "Open (84%)",
-      "lifts_open": 4,
+      "detail": "Open (88%)",
+      "lifts_open": 5,
       "lifts_total": 5,
-      "runs_open": 94,
+      "runs_open": 98,
       "runs_total": 117,
-      "acres_open": 859,
+      "acres_open": 903,
       "acres_total": 1024,
-      "percent_open": 0.84,
+      "percent_open": 0.88,
       "surface": null,
       "notes": "Early season conditions exist. Ski and ride with care, and respect all trail closures. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Safety Tip of the : Look uphill and avoid others before starting downhill or entering a trail. Know the Code. It's Your Responsibility.",
-      "reported_at": "2026-12-19T14:47:00Z",
+      "reported_at": "2026-12-19T17:22:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-19T15:51:22Z",
+  "updated": "2026-12-19T19:47:18Z",
   "source": "OpenSnow resort reports"
 }
