@@ -56,7 +56,7 @@
       "acres_total": null,
       "percent_open": 0.3,
       "surface": null,
-      "notes": "5:39 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Saturday, December 26, 2026.Happy Saturday! The holiday weekend is in full swing, and we've got a gorgeous Colorado winter day ahead! We picked up another inch-plus of fresh snow overnight, giving our slopes a nice refresh just in time for the weekend. With freshly groomed corduroy, sunny Colorado skies, and a high near 23 degrees, this morning is shaping up to be an especially beautiful time to get outside and enjoy your favorite local mountain.In case you missed yesterday's terrain update, fan favorites J",
+      "notes": "5:39 AM update – Good morning, skiers and riders! Welcome to the Eldora snow report for Saturday, December 26, 2026.Happy Saturday! The holiday weekend is in full swing, and we've got a gorgeous Colorado winter day ahead! We picked up another inch-plus of fresh snow overnight, giving our slopes a nice refresh just in time for the weekend. With freshly groomed corduroy, sunny Colorado skies, and a high near 23 degrees, today looks like a great day to get outside and enjoy your favorite local mountain. It'll be a bit blustery to begin with, with winds tapering throughout the day.In case you miss",
       "reported_at": "2026-12-26T12:39:16Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
@@ -92,17 +92,17 @@
     },
     "highlands": {
       "status": "Open",
-      "detail": "Open (91%)",
+      "detail": "Open (90%)",
       "lifts_open": 5,
       "lifts_total": 5,
-      "runs_open": 99,
+      "runs_open": 98,
       "runs_total": 117,
-      "acres_open": 927,
+      "acres_open": 917,
       "acres_total": 1024,
-      "percent_open": 0.91,
+      "percent_open": 0.9,
       "surface": null,
       "notes": "HAPPY HOLIDAYSSafety tip of the day: Alway stay in control. You Must be able to stop or avoid people or objects. Know the Code. It's Your Responsibility. Early season conditions still exist. Ski and ride with care, andrespect all trail closures. Keep warm in the upcoming temperatures and wind for the next few days. Remember the snow is thin!! Keep your speed down! Be careful in the flat light in the late afternoon. Merry-Go-Round has some good hot chocolate.",
-      "reported_at": "2026-12-26T13:32:00Z",
+      "reported_at": "2026-12-26T16:29:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -123,7 +123,7 @@
     "snowmass": {
       "status": "Open",
       "detail": "Open (67%)",
-      "lifts_open": 15,
+      "lifts_open": 16,
       "lifts_total": 19,
       "runs_open": 66,
       "runs_total": 99,
@@ -132,10 +132,10 @@
       "percent_open": 0.67,
       "surface": null,
       "notes": "Weather- Some clouds this morning will give way to generally sunny skies for the afternoon. High near 25F. Winds NNW at 5 to 10 mph. Take a ski or snowboard lesson early in your vacation…it's the quickest way to refresh your skills and increase your enjoyment on the slopes. Early season conditions exist on trails with natural snow. The following trails have man made snow coverage and are groomed most nights: Trestle, Banzai Ridge, Coney Glade, Max Park, Lunchline, Upper Scooper, Lower Hals Hollow, Fanny Hill, Meadows, Adam's Avenue, Lodgepole, Lunkerville, Lower Slider, Lower Green Cabin. Safe",
-      "reported_at": "2026-12-26T14:25:00Z",
+      "reported_at": "2026-12-26T15:25:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-26T15:15:41Z",
+  "updated": "2026-12-26T19:41:29Z",
   "source": "OpenSnow resort reports"
 }
