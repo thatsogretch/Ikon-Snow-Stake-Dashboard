@@ -17,14 +17,14 @@
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (73%)",
-      "lifts_open": 22,
+      "detail": "Open (74%)",
+      "lifts_open": 23,
       "lifts_total": 24,
-      "runs_open": 118,
+      "runs_open": 120,
       "runs_total": 162,
-      "acres_open": 1541,
+      "acres_open": 1602,
       "acres_total": 2538,
-      "percent_open": 0.73,
+      "percent_open": 0.74,
       "surface": null,
       "notes": "Good morning Copper faithful! Here is your snow and weather report for Wednesday, December 30th.No new snow to mention this morning. Today we should see mostly sunny skies with temps around 25F at mid-mountain. Moderate westerly winds are expected with the occasional gust to 25mph. Our next storm is still a few days out and hopefully it'll kick off 2027 with a bang.Speaking of 2027, join us tomorrow evening in Center Village for New Year's Eve festivities. Find all the details on the torchlight parade, music, and fireworks here.We're skiing and riding on almost 1900 acres of terrain to ring in",
       "reported_at": "2026-12-30T12:00:00Z",
@@ -136,6 +136,6 @@
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-30T16:57:25Z",
+  "updated": "2026-12-30T22:45:04Z",
   "source": "OpenSnow resort reports"
 }
