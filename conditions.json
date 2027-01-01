@@ -12,22 +12,22 @@
       "percent_open": 0.12,
       "surface": "Variable Conditions",
       "notes": "We are open for the 2026/27 Season! Uphill access is open to Black Mountain Lodge during operating hours and open to the summit outside of operating hours.As A-Basin celebrates its 80th anniversary this winter, join us all season in celebrating nearly a century of fantastic skiing and riding withevents, deals, giveaways, and more.80-Year-Olds Ski Free – You’ve been with us this whole time. So, in celebration of A-Basin'slegacy and yours, anyone who is 80 years old can ski free every Wednesday of the 2026/27winter season, plus our birthday weekend (December 5-6).$80 Lift Tickets - Snag a limite",
-      "reported_at": "2026-12-31T16:15:04Z",
+      "reported_at": "2027-01-01T12:39:08Z",
       "terrain_url": "https://www.arapahoebasin.com/snow-report/#terrainAndLiftStatus"
     },
     "copper": {
       "status": "Open",
-      "detail": "Open (78%)",
+      "detail": "Open (77%)",
       "lifts_open": 23,
       "lifts_total": 24,
-      "runs_open": 126,
+      "runs_open": 124,
       "runs_total": 162,
-      "acres_open": 1758,
+      "acres_open": 1714,
       "acres_total": 2538,
-      "percent_open": 0.78,
+      "percent_open": 0.77,
       "surface": null,
-      "notes": "Happy Thursday!No new snow to report this morning. Today we should see mostly sunny skies with a high temperature around 29 degrees and winds out of the west at 11 miles per hour gusting up to 16.Join us tonight in Center Village for New Year's Eve festivities. Find all the details on the torchlight parade, music, and fireworks here.We're skiing and riding on almost 1900 acres of terrain to ring in the New Year, a huge testament to the hard work from our Ski Patrol and Slope Maintenance departments. As you explore all that Copper has to offer, remember to ski smart and stay safe. Always check ",
-      "reported_at": "2026-12-31T11:36:12Z",
+      "notes": "Happy New Year!No new snow overnight, but get ready for snowfall this weekend. Midday tomorrow into midday Sunday will have some fresh powder to start off 2027 so be sure to get out there.Today will be sunny with temps into the mid-30s and southwest winds from 10-15 mph, gusting into the 20s.As you explore all that Copper has to offer, remember to ski smart and stay safe. Always check signage and follow all posted closures and directions from Ski Patrol. Conditions can vary across the mountain, so know your ability, ski in control, give others plenty of space, and always make sure you're prepa",
+      "reported_at": "2027-01-01T12:00:00Z",
       "terrain_url": "https://www.coppercolorado.com/the-mountain/trail-lift-info/winter-trail-report"
     },
     "winterpark": {
@@ -42,7 +42,7 @@
       "percent_open": 0.51,
       "surface": "Skier pack",
       "notes": null,
-      "reported_at": "2026-12-31T12:03:55Z",
+      "reported_at": "2027-01-01T12:11:36Z",
       "terrain_url": "https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "eldora": {
@@ -56,8 +56,8 @@
       "acres_total": null,
       "percent_open": 0.35,
       "surface": null,
-      "notes": "5:33 AM Update – Good morning, skiers and riders! Welcome to the Eldora snow report for Thursday, December 31, 2026. Happy New Year's Eve!It's the last day of 2026, so let's make those final turns count! Skies are expected to be mostly sunny with a high near 34. That's a pretty sweet way to close out the year at your local hill.Squeeze in a few more laps before the party starts, and ring in 2027. Thanks to our crews and to all of you for an amazing 2026. Here's to more turns together in the new year. See ya out there!Today's NWS Weather Snapshot: Mostly sunny, with a high near 34. Breezy, with",
-      "reported_at": "2026-12-31T12:33:00Z",
+      "notes": "5:38 AM Update – Good morning, skiers and riders! Welcome to the Eldora snow report for Friday, January 1, 2027. Happy New Year!A whole new year of turns starts today at your local hill. It's 34 degrees right now, with sunny skies expected and a high near 39.We made two resolutions for 2027. First, follow Your Responsibility Code: \"Always stay in control. You must be able to stop or avoid people or objects.\" It's a simple way to look out for each other all year long.Second, ski and ride more. Season pass prices go up Tuesday, so grab yours by Monday and save. Cheers to 2027. See ya out there!T",
+      "reported_at": "2027-01-01T12:38:00Z",
       "terrain_url": "https://www.eldora.com/the-mountain/current-conditions/trail-lift-status/"
     },
     "steamboat": {
@@ -67,12 +67,12 @@
       "lifts_total": 23,
       "runs_open": 117,
       "runs_total": 184,
-      "acres_open": 1732,
+      "acres_open": 1735,
       "acres_total": 3741,
       "percent_open": 0.64,
       "surface": "Packed Powder",
-      "notes": "December 31, 2026 - Good Morning Skiers and Riders! This is Eli with your snow report from 5am for Thursday, December 31st. Remember the easiest way to get up to date information is on the Ikon Pass app or website. Our Mid mountain base is 19.5 inches, the temperature is 30 degrees, the winds are 3 miles per hour from the southwest, with cloudy skies. The Summit base is 32.5 inches, the temperature is 23 degrees, the winds 12 miles per hour from the southwest. The base temperature is 24 degrees. We will be skiing and riding on 20 lifts, 117 runs, and 1732 acres on packed powder snow. Light up ",
-      "reported_at": "2026-12-31T12:42:18Z",
+      "notes": "January 1, 2026 - Good Morning Skiers and Riders! This is Eli with your snow report from 5am for Friday, January 1st. Remember the easiest way to get up to date information is on the Ikon Pass app or website. Our Mid mountain base is 19 inches, the temperature is 33 degrees, the winds are12 miles per hour from the south, with partly cloudy skies. The Summit base is 32.5 inches, the temperature is 27 degrees, the winds are13 miles per hour from the south. The base temperature is 25 degrees. We will be skiing and riding on 20 lifts, 117 runs, and 1,735 acres on packed powder snow. Night skiing a",
+      "reported_at": "2027-01-01T12:53:06Z",
       "terrain_url": "https://www.steamboat.com/the-mountain/mountain-report#lift-and-trail-status"
     },
     "aspenmtn": {
@@ -86,8 +86,8 @@
       "acres_total": 828,
       "percent_open": 0.93,
       "surface": null,
-      "notes": "Ringing in the New Year in Aspen Snowmass!!! This New Year's Eve, The Little Nell's 11th annual Dom Pérignon Party takes you Through the Decades. Move from room to room through the eras that shaped Aspen's favorite address, from the après-ski gatherings of the seventies to the opening of The Nell in the late eighties and the years that followed. Each space brings a different chapter to life with archival moments, signature cocktails, music and style. Live performances set the pace before a late-night DJ takes over and carries the celebration into 2027. Safety tip of the day: Read and obey all ",
-      "reported_at": "2026-12-31T13:18:00Z",
+      "notes": "HAPPY 2027! Kick off New Year's Day with the Bloody Good Tour. Make the rounds to six signature Bloody Marys at High Alpine, Merry-Go-Round, Sundeck, Elk Camp, Buttermilk Mountain Lodge, and Ullrhof, then crown your favorite. Keep the party going with DJ sets and patio après at The Cabin, Elk Camp, and Ullrhof in Snowmass. Don’t forget: every time you tap your Aspen Card at a resort restaurant, you're entered in the Tap to Win sweepstakes. Safety tip of the day: Keep off closed trails and out of closed areas. Know the Code. It's Your Responsibility.",
+      "reported_at": "2027-01-01T13:50:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/lift-status"
     },
     "highlands": {
@@ -101,8 +101,8 @@
       "acres_total": 1024,
       "percent_open": 0.86,
       "surface": null,
-      "notes": "HAPPY HOLIDAYSSafety tip of the day: Read and obey all signs, warnings and hazard markings. Know the Code. It's Your Responsibility. Early season conditions still exist. Ski and ride with care, andrespect all trail closures.Keep your speed down! Be careful in the flat light in the late afternoon. Bring on the snow this weekend!",
-      "reported_at": "2026-12-31T16:01:00Z",
+      "notes": "HAPPY NEW YEAR!Safety tip of the day: Keep off closed trails and out of closed areas.Know the Code. It's Your Responsibility. Early season conditions still exist. Ski and ride with care, andrespect all trail closures.Keep your speed down! Be careful in the flat light in the late afternoon. Bring on the snow this weekend!",
+      "reported_at": "2027-01-01T16:15:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/lift-status"
     },
     "buttermilk": {
@@ -116,8 +116,8 @@
       "acres_total": 472,
       "percent_open": 0.92,
       "surface": null,
-      "notes": "22°F Precipitation: 3% Humidity: 75% Wind: 6 mph Thursday 6:00 AM Partly cloudy All lifts open top to bottom with small park features set up in Red's Rover Park. Enjoy! Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: Read and obey all signs, warnings, and hazard markings. Runs groomed after 5am: Baby Doe, Bear, Columbine, Lover's Lane, and Midway Avenue. Relax... It's Buttermilk.",
-      "reported_at": "2026-12-31T14:34:00Z",
+      "notes": "21°F Precipitation: 0% Humidity: 63% Wind: 7 mph Friday 6:00 AM Clear with periodic clouds Happy New Year! Early season conditions exist. Ski and ride with care, and respect all trail closures. Safety Message: Keep off closed trails and out of closed areas. Runs groomed after 5am: Homestead Road, Larkspur, Tom's Thumb, Westward Ho, and Big Face Hollow. Relax... It's Buttermilk.",
+      "reported_at": "2027-01-01T13:48:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/buttermilk/lift-status"
     },
     "snowmass": {
@@ -131,11 +131,11 @@
       "acres_total": 3342,
       "percent_open": 0.72,
       "surface": null,
-      "notes": "Weather- A mix of clouds and sun. High 37F. Winds SW at 5 to 10 mph. Early season conditions exist on trails with natural snow. The following trails have man made snow coverage and are groomed most nights: Trestle, Banzai Ridge, Coney Glade, Max Park, Lunchline, Upper Scooper, Lower Scooper, Lower Hals Hollow, Fanny Hill, Meadows, Funnel, Assay Hill, Adam's Avenue, Lodgepole, Lunkerville, Lower Slider, Lower Green Cabin. Don't miss a free birding session with world-renowned bird expert Dick Filby: top of Village Express lift, 11am, in search of the spectacular Snowmass Rosy Finch show. Interme",
-      "reported_at": "2026-12-31T15:48:00Z",
+      "notes": "Weather- Abundant sunshine. High 43F. Winds SSE at 10 to 15 mph. Early season conditions exist on trails with natural snow. The following trails have man made snow coverage and are groomed most nights: Trestle, Banzai Ridge, Coney Glade, Max Park, Lunchline, Upper Scooper, Lower Scooper, Lower Hals Hollow, Fanny Hill, Meadows, Funnel, Assay Hill, Adam's Avenue, Lodgepole, Lunkerville, Lower Slider, Lower Green Cabin. Ullr Night tonight! Ride the Elk Camp gondola ($14) and enjoy s'mores and hot chocolate by a fire pit, tubing/Alpine Coaster (activities fee of $80/person). à la carte dinner at E",
+      "reported_at": "2027-01-01T14:35:00Z",
       "terrain_url": "https://www.aspensnowmass.com/four-mountains/snowmass/lift-status"
     }
   },
-  "updated": "2026-12-31T20:11:50Z",
+  "updated": "2027-01-01T18:08:41Z",
   "source": "OpenSnow resort reports"
 }
